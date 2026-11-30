@@ -38,7 +38,7 @@ export async function generateMetadata({
   }
   return {
     title: `${c.name}の車買取の流れ｜申し込みから入金までの${p.flow.length}ステップ【公式確認】`,
-    description: `${c.name}で車を売却する際の流れを、公式サイトの記載にもとづき${p.flow.length}ステップに整理しています（${PROCEDURE_CHECKED_ON}確認）。入金までの期間と、各段階で決める事項もご説明します。`,
+    description: `${c.name}で車を売却する際の流れを、公式サイトの記載にもとづき${p.flow.length}ステップに整理しています（${p.flowCheckedOn ?? PROCEDURE_CHECKED_ON}確認）。入金までの期間と、各段階で決める事項もご説明します。`,
     alternates: { canonical: `/gyosha/${c.slug}/nagare/` },
   };
 }
