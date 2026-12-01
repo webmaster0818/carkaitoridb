@@ -65,6 +65,11 @@ export default function SiteFooter() {
               { href: "/guide/uru-timing/", label: "車を売るタイミング" },
               { href: "/guide/kojin-baibai/", label: "個人売買の名義変更" },
               { href: "/guide/haisha-tetsuzuki/", label: "廃車の手続きと費用" },
+              { href: "/guide/nyukin/", label: "入金時期と即日・現金" },
+              { href: "/guide/haisha-shitadori/", label: "廃車にする車の下取り" },
+              { href: "/guide/katte-sugu/", label: "車を買ってすぐ売る" },
+              { href: "/guide/butsuketa/", label: "引き渡し前にぶつけたとき" },
+              { href: "/guide/menkyo-henno/", label: "免許返納後の車の処分" },
             ]}
           />
           <FooterCol
