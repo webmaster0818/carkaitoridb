@@ -60,6 +60,11 @@ export default function SiteFooter() {
               { href: "/situation/loan/", label: "ローンが残っている車の売却" },
               { href: "/situation/shakenkire/", label: "車検切れの車の売却" },
               { href: "/guide/shorui/", label: "売却の必要書類ガイド" },
+              { href: "/situation/fudousha/", label: "動かない車の売却" },
+              { href: "/guide/nagare/", label: "車を売る流れ" },
+              { href: "/guide/uru-timing/", label: "車を売るタイミング" },
+              { href: "/guide/kojin-baibai/", label: "個人売買の名義変更" },
+              { href: "/guide/haisha-tetsuzuki/", label: "廃車の手続きと費用" },
             ]}
           />
           <FooterCol
