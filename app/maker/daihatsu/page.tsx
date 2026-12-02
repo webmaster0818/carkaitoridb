@@ -187,7 +187,7 @@ export default function MakerDaihatsuPage() {
         <Link href="/gyosha/carseven/" className="text-vermilion underline underline-offset-4">カーセブン</Link>
         は買取対象として国産車および輸入車を掲載し、国産のブランド名としてダイハツを含むメーカー名を公式サイトに挙げています（2026年11月25日確認）。
         <Link href="/gyosha/nextage/" className="text-vermilion underline underline-offset-4">ネクステージ</Link>
-        は、公式の買取ページのよくあるご質問で、車両に大きなダメージや不具合があっても「ある程度の価格で売れることがほとんど」、車検切れの車も「普通の車と同じように売ることが可能」、ローン中の車も「売ることが可能」と記載しています（2026年11月1日確認）。
+        は、公式の買取ページのよくあるご質問で、車両に大きなダメージや不具合があっても「ある程度の価格で売れることがほとんど」、車検切れの車も「普通の車と同じように売ることが可能」、ローン中の車も「売ることが可能」と記載しています（2026年12月2日確認）。
         <Link href="/gyosha/zubat-car-kaitori/" className="text-vermilion underline underline-offset-4">ズバット 車買取比較</Link>
         は一括査定の仲介サービスで、事故車・不動車・旧車は対応できる業者が限られ、地域や車種によっては査定可能な業者が存在しない場合があり、改造車は改造の程度によっては査定できなくなるなど車買取業者ごとに対応が異なると公式FAQに記載しています（2026年11月15日確認）。
       </p>
