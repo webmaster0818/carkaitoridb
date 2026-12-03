@@ -80,6 +80,11 @@ export default function SiteFooter() {
               { href: "/guide/20nen-ochi/", label: "20年落ちの車の買取" },
               { href: "/guide/kaizousha/", label: "改造車の買取" },
               { href: "/guide/kakutei-shinkoku/", label: "車の売却と確定申告" },
+              { href: "/guide/satei-jikan/", label: "車査定の所要時間" },
+              { href: "/guide/rieki-ritsu/", label: "中古車販売の利益率" },
+              { href: "/guide/kasoukou/", label: "過走行車の買取" },
+              { href: "/guide/shitadori-shiwake/", label: "車の下取りの仕訳" },
+              { href: "/guide/hoken/", label: "車の売却と自動車保険" },
             ]}
           />
           <FooterCol
