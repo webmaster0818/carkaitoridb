@@ -70,6 +70,11 @@ export default function SiteFooter() {
               { href: "/guide/katte-sugu/", label: "車を買ってすぐ売る" },
               { href: "/guide/butsuketa/", label: "引き渡し前にぶつけたとき" },
               { href: "/guide/menkyo-henno/", label: "免許返納後の車の処分" },
+              { href: "/guide/satei-simulation/", label: "車査定シミュレーションの比較" },
+              { href: "/guide/parts-kaitori/", label: "車のパーツ買取" },
+              { href: "/guide/nannen-noru/", label: "車は何年乗る？" },
+              { href: "/guide/jikosha-shitadori/", label: "事故車の下取り" },
+              { href: "/guide/lease/", label: "リース車の買取・売却" },
             ]}
           />
           <FooterCol
