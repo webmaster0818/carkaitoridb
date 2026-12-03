@@ -75,6 +75,11 @@ export default function SiteFooter() {
               { href: "/guide/nannen-noru/", label: "車は何年乗る？" },
               { href: "/guide/jikosha-shitadori/", label: "事故車の下取り" },
               { href: "/guide/lease/", label: "リース車の買取・売却" },
+              { href: "/guide/ikkatsu-satei/", label: "車の一括査定" },
+              { href: "/guide/zankure/", label: "残クレの車を売る" },
+              { href: "/guide/20nen-ochi/", label: "20年落ちの車の買取" },
+              { href: "/guide/kaizousha/", label: "改造車の買取" },
+              { href: "/guide/kakutei-shinkoku/", label: "車の売却と確定申告" },
             ]}
           />
           <FooterCol
