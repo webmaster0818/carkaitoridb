@@ -88,6 +88,11 @@ export default function SiteFooter() {
               { href: "/guide/satei-sho/", label: "車の査定書（査定証）" },
               { href: "/guide/yushutsu/", label: "車の輸出と買取" },
               { href: "/guide/shutchou-satei/", label: "車の出張査定" },
+              { href: "/guide/suibotsusha/", label: "水没車・冠水車の買取" },
+              { href: "/guide/keiyakusho/", label: "車買取の契約書" },
+              { href: "/guide/satei-kijun/", label: "車の査定基準" },
+              { href: "/guide/aimitsumori/", label: "車買取の相見積もり" },
+              { href: "/guide/zouyozei/", label: "車の贈与と贈与税" },
             ]}
           />
           <FooterCol
