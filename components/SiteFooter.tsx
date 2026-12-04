@@ -85,6 +85,9 @@ export default function SiteFooter() {
               { href: "/guide/kasoukou/", label: "過走行車の買取" },
               { href: "/guide/shitadori-shiwake/", label: "車の下取りの仕訳" },
               { href: "/guide/hoken/", label: "車の売却と自動車保険" },
+              { href: "/guide/satei-sho/", label: "車の査定書（査定証）" },
+              { href: "/guide/yushutsu/", label: "車の輸出と買取" },
+              { href: "/guide/shutchou-satei/", label: "車の出張査定" },
             ]}
           />
           <FooterCol
