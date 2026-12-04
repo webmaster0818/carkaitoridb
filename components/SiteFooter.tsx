@@ -93,6 +93,10 @@ export default function SiteFooter() {
               { href: "/guide/satei-kijun/", label: "車の査定基準" },
               { href: "/guide/aimitsumori/", label: "車買取の相見積もり" },
               { href: "/guide/zouyozei/", label: "車の贈与と贈与税" },
+              { href: "/guide/online-satei/", label: "車のオンライン査定" },
+              { href: "/guide/ininjo/", label: "車買取の委任状" },
+              { href: "/guide/ryoshusho/", label: "車買取の領収書" },
+              { href: "/guide/zensonsha/", label: "全損車の買取" },
             ]}
           />
           <FooterCol
