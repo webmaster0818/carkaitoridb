@@ -46,6 +46,11 @@ export interface Company {
   updated_date?: string;
   /** 業者別の追加FAQ（公式確認済みの内容のみ。共通FAQの前に出す） */
   extra_faq?: { q: string; a: string }[];
+  /** 手数料・費用の一覧表（項目ごとに公式の記載と出典。lead_answer の直下に出す） */
+  fee_table?: {
+    checked: string;
+    rows: { item: string; cost: string; detail: string; source: string }[];
+  };
   /** 関連ガイド（サイト内リンク・関連ページ欄の先頭に出す） */
   related_links?: { path: string; label: string; desc: string }[];
   /** 査定方法別の流れ（公式「査定の流れ」ページで確認できた社のみ） */

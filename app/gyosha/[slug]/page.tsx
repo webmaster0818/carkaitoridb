@@ -92,6 +92,37 @@ export default async function GyoshaPage({
             <p className="text-[15px] font-bold leading-loose text-steel-900">{c.lead_answer}</p>
           </div>
         )}
+        {c.fee_table && (
+          <section className="mt-8 max-w-4xl">
+            <h2 className="section-title mb-4">{c.name}の買取でかかる手数料・費用の一覧</h2>
+            <div className="overflow-x-auto border border-chalk-line">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    <th className="w-32 md:w-40">項目</th>
+                    <th className="w-28 md:w-36">費用</th>
+                    <th>公式の記載（出典）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {c.fee_table.rows.map((r) => (
+                    <tr key={r.item}>
+                      <th>{r.item}</th>
+                      <td className="font-bold">{r.cost}</td>
+                      <td>
+                        {r.detail}
+                        <span className="mt-1 block text-xs text-steel-500">出典: {r.source}</span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-xs text-steel-500">
+              {c.name}公式サイトにて{jaDate(c.fee_table.checked)}に確認。「記載なし」は公式サイトで金額・有無を確認できなかった項目で、無料という意味ではありません。契約前に見積書・契約書面で内訳をご確認ください。
+            </p>
+          </section>
+        )}
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           {c.name}のサービス条件を、公式サイトの記載にもとづき一次確認しています（確認日: {jaDate(c.confirmed_date)}）。
           サービス形態: {serviceTypeOf(c)}。対象: {fmt(c.target)}。対応エリア: {fmt(c.area)}。
