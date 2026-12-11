@@ -169,7 +169,7 @@ const data: GuideArticleProps = {
     },
     {
       "name": "アップル「よくあるご質問」",
-      "url": "https://www.applenet.co.jp/guide/satei/first/faq.html"
+      "url": "https://www.applenet.co.jp/faq/"
     },
     {
       "name": "アップル「車買取査定にかかる時間はどれくらい？」",
