@@ -21,7 +21,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-08-10",
-  dateModified: "2026-10-20",
+  dateModified: "2026-12-13",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -111,6 +111,10 @@ export default function ShoruiGuidePage() {
     {
       q: "納税証明書は必ず必要ですか？",
       a: "近年は納税確認の電子化が進み、紙の納税証明書が不要になるケースもあります。ただし納付直後で確認が取れない場合や、業者側の運用によって書面を求められる場合もあるため、必要かどうかは売却先にご確認ください。再発行は普通車が都道府県税事務所、軽自動車が市区町村の窓口です。",
+    },
+    {
+      q: "車を売る側に車庫証明は必要ですか？",
+      a: "普通車の名義変更で使う車庫証明（自動車保管場所証明書）は、新しい使用者のものです。使用の本拠の位置が変わる場合に必要とされ、証明の日から概ね1か月以内のものを用意します。売る側が自分の車庫証明を用意する必要はありません。買い替えで新しい車を登録する場合は、その車の使用者として必要になることがあります（国土交通省 自動車検査登録総合ポータルサイト・2026年12月13日確認）。",
     },
   ];
 
@@ -229,6 +233,13 @@ export default function ShoruiGuidePage() {
               </div>
             ))}
           </div>
+          <p className="mt-5 text-sm leading-loose text-steel-700">
+            引っ越しの回数や氏名の変更に応じた追加書類と、買取4社の案内は
+            <Link href="/guide/juminhyo/" className="text-vermilion underline underline-offset-4">車の売却と住民票のページ</Link>
+            、リサイクル券の代わりになる書類の印刷手順は
+            <Link href="/guide/recycle-yotakukin/" className="text-vermilion underline underline-offset-4">リサイクル預託金のページ</Link>
+            をご覧ください。
+          </p>
         </section>
 
         {/* 業者選び */}

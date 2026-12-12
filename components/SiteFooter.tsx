@@ -97,6 +97,10 @@ export default function SiteFooter() {
               { href: "/guide/ininjo/", label: "車買取の委任状" },
               { href: "/guide/ryoshusho/", label: "車買取の領収書" },
               { href: "/guide/zensonsha/", label: "全損車の買取" },
+              { href: "/guide/takaku-uru/", label: "車を高く売る方法" },
+              { href: "/guide/recycle-yotakukin/", label: "リサイクル預託金" },
+              { href: "/guide/campaign/", label: "車買取のキャンペーン" },
+              { href: "/guide/juminhyo/", label: "車の売却と住民票" },
             ]}
           />
           <FooterCol

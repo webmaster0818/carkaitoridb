@@ -194,6 +194,12 @@ export default function GuideGenkaPointPage() {
           <h2 className="section-title mb-5">あわせて読む</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             <li>
+              <Link href="/guide/takaku-uru/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">車を高く売る方法</span>
+                <span className="mt-1 block text-xs text-steel-500">買取6社の公式の助言の比較</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/trouble/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">車買取のトラブル対処法</span>
                 <span className="mt-1 block text-xs text-steel-500">二重査定・契約後キャンセルへの備え</span>

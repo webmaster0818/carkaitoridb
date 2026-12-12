@@ -325,6 +325,11 @@ export default function GuideZeikinPage() {
           <p className="mt-4 text-sm leading-loose text-steel-700">
             したがって、車を売却する場合は、預託済みのリサイクル料金に相当する額（リサイクル預託金相当額）を次の所有者側から受け取る形で精算する商慣行が一般的です。見積もりでは買取金額と一体になっている場合と別枠表示の場合があるため、内訳をご確認ください。一方、ご自身の車をそのまま廃車（解体）にする場合は、預託済みの料金が解体時のリサイクルに使われるため返金はされません。預託状況はリサイクル券や自動車リサイクルシステムの照会で確認できます。
           </p>
+          <p className="mt-4 text-sm leading-loose text-steel-700">
+            内訳の目安、自分の車の料金を調べる手順、リサイクル券を紛失したときの扱いは、
+            <Link href="/guide/recycle-yotakukin/" className="text-vermilion underline underline-offset-4">リサイクル預託金のページ</Link>
+            で整理しています。
+          </p>
         </section>
 
         {/* 注意点 */}
