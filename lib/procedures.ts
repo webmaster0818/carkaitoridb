@@ -39,6 +39,8 @@ export interface Procedure {
     rows?: { label: string; body: string }[];
     note?: string;
     sources: { label: string; url: string }[];
+    /** この節だけ確認日が異なる場合（無ければ flowCheckedOn） */
+    checkedOn?: string;
   }[];
   /** 必要書類の一覧を公式で再確認した日（無ければ PROCEDURE_CHECKED_ON） */
   docsCheckedOn?: string;

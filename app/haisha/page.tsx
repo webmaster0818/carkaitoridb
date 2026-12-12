@@ -1,13 +1,49 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
 import { getCategory } from "@/lib/companies";
 
 export const metadata: Metadata = {
-  title: "廃車・事故車・不動車の買取｜処分前に確認したい判断ポイント",
+  title: "廃車・事故車の買取｜事故車は廃車にする前に売れるか、損傷の状態別の依頼先と4社の条件",
   description:
-    "動かない車・事故車・車検切れの車を、廃車にする前に売却するための判断ポイントと、廃車・事故車買取サービス4社（ハイシャル・カーネクスト・廃車本舗・タウ）の引取・書類代行・入金・キャンセル規定を、公式サイトでの一次確認にもとづき掲載しています。確認日は各社ごとに明記しています。",
+    "事故車を廃車にする前に買取に出せるかを、損傷の状態別にご説明します。廃車・事故車の買取4社（ハイシャル・カーネクスト・廃車本舗・タウ）の引取・書類代行・入金・キャンセル規定を公式サイトで確認し、動かない車・車検切れの車の判断ポイントも掲載しています。",
   alternates: { canonical: "/haisha/" },
 };
+
+const JIKO_ROWS: { state: string; body: ReactNode }[] = [
+  {
+    state: "修理済み、または走行に支障がない傷・凹み",
+    body: (
+      <>
+        一般の買取店でも査定を受けられます。<Link href="/gyosha/gulliver/" className="text-vermilion underline underline-offset-4">ガリバー</Link>は、修理済みの車や、バンパーの傷・ドアの凹みなど走行に支障がない事故車を査定・買取の対象としています。走行できないほどの損傷で、手続きに多大な日数がかかる車は、すぐには対応できないとも記載しています。
+      </>
+    ),
+  },
+  {
+    state: "自走できない・大破している",
+    body: (
+      <>
+        <Link href="/gyosha/tau/" className="text-vermilion underline underline-offset-4">事故車買取のタウ</Link>は、ひどく損傷した事故車も買い取ると記載しています。<Link href="/gyosha/haisyahonpo/" className="text-vermilion underline underline-offset-4">廃車本舗</Link>は、事故車・不動車・古い車を基本的に買い取り、他店で値段がつかない場合も相談できるとしています。<Link href="/gyosha/carnext/" className="text-vermilion underline underline-offset-4">カーネクスト</Link>は「事故車でも状態に応じて買取可能」としています。
+      </>
+    ),
+  },
+  {
+    state: "水没・火災で損傷した",
+    body: "タウは、水没・火災車両も買取可能と記載しています。廃車本舗も、事故車・水没車・不動車の買取の案内を掲載しています。",
+  },
+  {
+    state: "査定後に断る可能性がある",
+    body: "費用の条件を先に確認してください。タウはご利用規約で、提示された買取価格を承諾したあと売買契約に至らなかった場合の査定手数料を、1台あたり20,000円と定めています。契約後のキャンセル料は、下の「状況別の注意点」に掲載しています。",
+  },
+];
+
+const JIKO_SOURCES = [
+  { label: "ガリバー公式「事故車は買取できるの？」", url: "https://221616.com/satei/faq/accident-car/" },
+  { label: "事故車買取のタウ公式「よくあるご質問」", url: "https://www.tau-reuse.com/support/faq/" },
+  { label: "廃車本舗公式「よくある質問」", url: "https://haisyahonpo.jp/faq/impossible" },
+  { label: "カーネクスト公式", url: "https://www.carnext.jp/" },
+];
 
 export default function HaishaPage() {
   const cat = getCategory("haisha");
@@ -15,8 +51,47 @@ export default function HaishaPage() {
     <CategoryHub
       cat={cat}
       kicker="SCRAP AND DAMAGED CARS"
-      h1="廃車・事故車・不動車の買取｜処分前に確認したい判断ポイント"
+      h1="廃車・事故車・不動車の買取｜事故車を廃車にする前に確認したい依頼先と条件"
       intro="動かない車・事故車・車検切れの車は、費用を払って処分するものと考えられがちですが、パーツや資源としての価値を前提に買い取る廃車買取という仕組みがあります。本ページでは、廃車手続きに関する一般的な知識と、廃車買取サービスの公式サイトで確認した条件をご説明します。"
+      leadSection={
+        <section className="mt-10">
+          <h2 className="section-title mb-4">事故車は廃車にする前に買取の査定を受けられます</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-700">
+            事故車は、走れないほど壊れていても買取の対象になる場合があります。解体したあとは車として売ることができないため、廃車の手続きを始める前に査定を受けてください。依頼先は、損傷の状態によって次のように分かれます。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  <th className="w-36 md:w-52">事故車の状態</th>
+                  <th>依頼先の例と公式サイトの記載</th>
+                </tr>
+              </thead>
+              <tbody>
+                {JIKO_ROWS.map((r) => (
+                  <tr key={r.state}>
+                    <th>{r.state}</th>
+                    <td className="text-[13px] leading-relaxed">{r.body}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 max-w-3xl text-xs leading-relaxed text-steel-500">
+            出典:{" "}
+            {JIKO_SOURCES.map((s, i) => (
+              <span key={s.url}>
+                {i > 0 && "、"}
+                <a href={s.url} rel="nofollow noopener noreferrer" target="_blank" className="underline">{s.label}</a>
+              </span>
+            ))}
+            （2026年12月12日確認）。タウのご利用規約の確認日は2026年12月8日です。
+          </p>
+          <p className="mt-4 max-w-3xl text-sm leading-loose text-steel-700">
+            修復歴になる部位と申告の決まりは<Link href="/guide/jikosha-shitadori/" className="text-vermilion underline underline-offset-4">事故車の下取り</Link>、水に浸かった車は<Link href="/guide/suibotsusha/" className="text-vermilion underline underline-offset-4">水没車の買取</Link>、買取に出さず抹消登録をする場合の手数料と期限は<Link href="/guide/haisha-tetsuzuki/" className="text-vermilion underline underline-offset-4">廃車の手続きと費用</Link>でご説明しています。
+          </p>
+        </section>
+      }
       points={[
         {
           t: "「解体処分」と「廃車買取」の違い",
@@ -50,6 +125,10 @@ export default function HaishaPage() {
         },
       ]}
       faqs={[
+        {
+          q: "事故車は、廃車にするのと買取に出すのとどちらがよいですか？",
+          a: "先に買取の査定を受け、金額と費用を確かめてから廃車にするかを決める方法をおすすめします。事故車買取のタウはひどく損傷した車や水没・火災車両も買取の対象とし、廃車本舗も事故車・不動車・古い車を基本的に買い取ると公式サイトに記載しています（2026年12月12日確認）。値段がつかない場合も、ハイシャルは引き取りと廃車手続き代行の費用を0円としています（2026年12月10日確認）。",
+        },
         {
           q: "動かない車・エンジンがかからない車でも売れますか？",
           a: "掲載しているハイシャルは、対応地域のページで「事故車・動かない車・年式が古い車・走行距離10万キロ超えの車」を対象に挙げ、よくある質問で不動車・事故車・故人名義の車・ローンが残っている車でも引取・手続きの費用はかからないと記載しています（2026年10月20日確認）。個別の車両の扱いは同社への確認が必要です。",

@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CompanyCard from "@/components/CompanyCard";
@@ -20,6 +21,8 @@ export interface HubProps {
   /** 状況別の注意（一般知識のみ） */
   cautions: HubSectionItem[];
   faqs: { q: string; a: string }[];
+  /** 冒頭（リード文の直後）に入れる節（任意） */
+  leadSection?: ReactNode;
 }
 
 export default function CategoryHub({
@@ -30,6 +33,7 @@ export default function CategoryHub({
   points,
   cautions,
   faqs,
+  leadSection,
 }: HubProps) {
   const hubCompanies = cat.companySlugs.map((s) => getCompany(s));
   const otherCats = categories.filter((c) => c.slug !== cat.slug);
@@ -49,6 +53,8 @@ export default function CategoryHub({
           {h1}
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">{intro}</p>
+
+        {leadSection}
 
         {/* 判断ポイント（一般知識） */}
         <section className="mt-12">

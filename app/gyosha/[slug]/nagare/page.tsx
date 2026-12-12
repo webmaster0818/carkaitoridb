@@ -200,7 +200,7 @@ export default async function NagarePage({
                   </a>
                 </span>
               ))}
-              （{flowChecked}確認）
+              （{sec.checkedOn ?? flowChecked}確認）
             </p>
           </section>
         ))}
