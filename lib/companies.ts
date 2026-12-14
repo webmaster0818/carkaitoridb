@@ -21,6 +21,8 @@ export interface Company {
   name: string;
   official_url: string;
   affiliateUrl?: string | null;
+  /** ASP 発行の計測画像（1×1）。発行コードのまま */
+  affiliateImpression?: string | null;
   operator: Operator;
   service_type?: string | null;
   target?: string | null;
@@ -108,11 +110,11 @@ export function pickupSummary(c: Company): string {
 }
 
 /** CTAリンク: affiliateUrlがあれば優先(sponsored)・なければ公式(nofollow) */
-export function ctaFor(c: Company): { href: string; rel: string } {
+export function ctaFor(c: Company): { href: string; rel: string; pixel: string | null; sponsored: boolean } {
   if (c.affiliateUrl) {
-    return { href: c.affiliateUrl, rel: "sponsored nofollow noopener" };
+    return { href: c.affiliateUrl, rel: "sponsored nofollow noopener", pixel: c.affiliateImpression ?? null, sponsored: true };
   }
-  return { href: c.official_url, rel: "nofollow noopener" };
+  return { href: c.official_url, rel: "nofollow noopener", pixel: null, sponsored: false };
 }
 
 export interface Category {

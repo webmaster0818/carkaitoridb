@@ -141,6 +141,8 @@
     "slug": "truck-oukoku",
     "name": "トラック王国",
     "official_url": "https://www.55truck.com/",
+    "affiliateUrl": "https://t.felmat.net/fmcl?ak=C200C.1.Z4154T.A144050J",
+    "affiliateImpression": "https://t.felmat.net/fmimp/C200C.Z4154T.A144050J",
     "operator": {
       "name": "株式会社トラックオーコク",
       "address": "東京都渋谷区笹塚1-55-7 マルエスファーストビル",
@@ -1169,6 +1171,8 @@
     "slug": "ucarpac",
     "name": "ユーカーパック",
     "official_url": "https://ucarpac.com/",
+    "affiliateUrl": "https://px.a8.net/svt/ejp?a8mat=4BIQIA+30AXE+3O80+68U4Y",
+    "affiliateImpression": "https://www12.a8.net/0.gif?a8mat=4BIQIA+30AXE+3O80+68U4Y",
     "service_type": "オークション型（査定1回で車両情報を買取店向けオークションに出品し、UcarPACが仲介・エスクロー方式で代金を管理）",
     "operator": {
       "name": "UcarPAC株式会社（英文社名 UcarPAC Co. LTD.）",

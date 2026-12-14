@@ -5,6 +5,7 @@ import {
   fmt,
   serviceTypeOf,
 } from "@/lib/companies";
+import AffPixel from "@/components/AffPixel";
 
 /** カテゴリハブ・TOPで使う業者比較カード（companies.jsonのみが情報源） */
 export default function CompanyCard({ company }: { company: Company }) {
@@ -58,7 +59,7 @@ export default function CompanyCard({ company }: { company: Company }) {
           className="btn-primary flex-1 text-sm"
         >
           公式サイトへ
-        </a>
+        </a><AffPixel src={cta.pixel} />
         <Link
           href={`/gyosha/${company.slug}/`}
           className="btn-ghost flex-1 text-sm"

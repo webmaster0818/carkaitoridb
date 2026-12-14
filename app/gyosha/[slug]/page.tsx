@@ -13,6 +13,7 @@ import {
 } from "@/lib/companies";
 import { jaDate } from "@/lib/site";
 import { getProcedure } from "@/lib/procedures";
+import AffPixel from "@/components/AffPixel";
 
 export function generateStaticParams() {
   return companies.map((c) => ({ slug: c.slug }));
@@ -151,11 +152,14 @@ export default async function GyoshaPage({
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a href={cta.href} rel={cta.rel} target="_blank" className="btn-primary">
               {c.name}の公式サイトを見る
-            </a>
+            </a><AffPixel src={cta.pixel} />
             <Link href="/compare/" className="btn-ghost">
               27社比較表で他社と比較する
             </Link>
           </div>
+          {cta.sponsored && (
+            <p className="mt-2 text-xs text-steel-500">※公式サイトへのボタンは広告（PR）リンクです</p>
+          )}
           {proc && (
             <div className="mt-6 border border-chalk-line bg-chalk-card px-5 py-4">
               <p className="text-sm font-bold text-steel-900">{c.name}の手続きの詳細</p>

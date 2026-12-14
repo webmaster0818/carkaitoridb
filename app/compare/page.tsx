@@ -10,6 +10,7 @@ import {
   serviceTypeOf,
 } from "@/lib/companies";
 import { CHECKED_RANGE_LABEL } from "@/lib/site";
+import AffPixel from "@/components/AffPixel";
 
 export const metadata: Metadata = {
   title: "車買取27社の比較表【査定料・入金・キャンセル規定を公式確認】",
@@ -71,7 +72,7 @@ export default function ComparePage() {
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
                         公式サイト ↗
-                      </a>
+                      </a><AffPixel src={cta.pixel} />
                       {c.status_notice && (
                         <p className="mt-2 text-[11px] font-bold leading-relaxed text-vermilion-dark">
                           {c.status_notice}

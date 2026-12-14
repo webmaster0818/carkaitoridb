@@ -5,6 +5,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { companies, ctaFor, fmt, getCompany, isNA } from "@/lib/companies";
 import { PROCEDURE_CHECKED_ON, getProcedure, procedureSlugs } from "@/lib/procedures";
+import AffPixel from "@/components/AffPixel";
 
 /** 名義変更の手続きで公的機関が定める書類（2026年10月25日確認） */
 const PUBLIC_CHECKED_ON = "2026年10月25日";
@@ -302,11 +303,14 @@ export default async function ShoruiPage({
           <div className="flex flex-col gap-3 sm:flex-row">
             <a href={cta.href} rel={cta.rel} target="_blank" className="btn-primary">
               {c.name}の公式サイトを見る
-            </a>
+            </a><AffPixel src={cta.pixel} />
             <Link href={`/gyosha/${c.slug}/`} className="btn-ghost">
               {c.name}の手数料・入金・キャンセル規定
             </Link>
           </div>
+          {cta.sponsored && (
+            <p className="mt-2 text-xs text-steel-500">※公式サイトへのボタンは広告（PR）リンクです</p>
+          )}
         </section>
       </article>
     </>
