@@ -238,6 +238,8 @@ export default function ShoruiGuidePage() {
             <Link href="/guide/juminhyo/" className="text-vermilion underline underline-offset-4">車の売却と住民票のページ</Link>
             、リサイクル券の代わりになる書類の印刷手順は
             <Link href="/guide/recycle-yotakukin/" className="text-vermilion underline underline-offset-4">リサイクル預託金のページ</Link>
+            、電子車検証で券面に載らない所有者・有効期間の確かめ方は
+            <Link href="/guide/denshi-shakensho/" className="text-vermilion underline underline-offset-4">電子車検証のページ</Link>
             をご覧ください。
           </p>
         </section>

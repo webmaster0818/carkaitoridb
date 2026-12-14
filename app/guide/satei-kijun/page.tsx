@@ -110,6 +110,11 @@ const data: GuideArticleProps = {
     { "name": "日本自動車査定協会「変更箇所のお知らせ」2026年10月版", "url": "http://www.jaai.or.jp/images/jissiten/sateikijun261001/henkoukasho.pdf" }
   ],
   "related": [
+    {
+      "href": "/guide/auto-auction/",
+      "title": "オートオークションに個人は出品できる？",
+      "desc": "業者向けオークションの入会資格と出品条件"
+    },
     { "href": "/guide/jikosha-shitadori/", "title": "事故車の下取り", "desc": "修復歴になる部位の一覧" },
     { "href": "/guide/kasoukou/", "title": "過走行車の買取", "desc": "走行キロの加減率" },
     { "href": "/guide/genka-point/", "title": "減額されやすい箇所", "desc": "査定前にできる準備" },

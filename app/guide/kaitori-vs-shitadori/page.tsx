@@ -277,6 +277,12 @@ export default function GuideKaitoriVsShitadoriPage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/kaikae-tetsuzuki/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">車の買い替えの手続き</span>
+                <span className="mt-1 block text-xs text-steel-500">売却・下取りと保険の車両入替、自動車税の順番</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/compare/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">車買取27社の統一比較表</span>
                 <span className="mt-1 block text-xs text-steel-500">27社の条件を同じ基準で比較</span>

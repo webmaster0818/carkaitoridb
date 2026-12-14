@@ -183,6 +183,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/kaigai-funin/",
+      "title": "海外赴任で車はどうする？",
+      "desc": "海外渡航の中断証明書（海外特則）の3社比較"
+    },
+    {
       "href": "/guide/zeikin/",
       "title": "車の税金の返金",
       "desc": "自賠責・重量税の扱い"
