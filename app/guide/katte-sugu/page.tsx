@@ -131,6 +131,7 @@ const data: GuideArticleProps = {
     { name: "国民生活センター「車を売る際は要注意！中古車の売却トラブル」", url: SRC.kokusen, note: "2024年6月18日公表" },
   ],
   related: [
+    { href: "/guide/kankyou-seinouwari/", title: "環境性能割の廃止", desc: "2026年3月31日で廃止された取得時の税" },
     { href: "/situation/loan/", title: "ローンが残っている車の売却", desc: "所有権解除と残債の精算" },
     { href: "/guide/uru-timing/", title: "車を売るタイミング", desc: "4月1日の課税と年数の節目" },
     { href: "/guide/zeikin/", title: "車の税金の返金について", desc: "売却では還付なし、廃車なら戻る税金" },

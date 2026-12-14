@@ -151,6 +151,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/tanshin-funin/",
+      "title": "単身赴任で車はどうする？",
+      "desc": "国内の赴任先へ持っていくときの変更登録"
+    },
+    {
       "href": "/guide/kaikae-tetsuzuki/",
       "title": "車の買い替えの手続き",
       "desc": "売却・下取りと保険の車両入替の順番"

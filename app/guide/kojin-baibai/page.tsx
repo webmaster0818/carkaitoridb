@@ -134,6 +134,7 @@ const data: GuideArticleProps = {
     { name: "川崎市「軽自動車税」", url: SRC.kawasaki },
   ],
   related: [
+    { href: "/guide/jouto-shomeisho/", title: "車の譲渡証明書の書き方", desc: "第21号様式の記入欄と記入例" },
     { href: "/guide/auto-auction/", title: "オートオークションと個人", desc: "業者向けオークションの入会資格と個人の売り方" },
     { href: "/guide/nagare/", title: "車を売る流れ", desc: "業者に売る場合の6ステップ" },
     { href: "/guide/shorui/", title: "車売却の必要書類一覧", desc: "紛失時の再発行窓口" },

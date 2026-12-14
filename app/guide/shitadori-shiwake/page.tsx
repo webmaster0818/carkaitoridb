@@ -240,6 +240,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/houjin-baikyaku/",
+      "title": "法人名義の車を売るときの必要書類",
+      "desc": "法人の印鑑証明書・登記事項証明書"
+    },
+    {
       "href": "/guide/kakutei-shinkoku/",
       "title": "車の売却と確定申告",
       "desc": "譲渡所得と50万円控除"

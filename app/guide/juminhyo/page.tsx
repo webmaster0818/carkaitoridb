@@ -197,6 +197,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/tanshin-funin/",
+      "title": "単身赴任で車はどうする？",
+      "desc": "赴任先へ持っていくときの変更登録と車庫証明"
+    },
+    {
       "href": "/guide/shorui/",
       "title": "車売却の必要書類",
       "desc": "普通車・軽自動車の書類一覧"

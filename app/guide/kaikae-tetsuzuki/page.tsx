@@ -148,6 +148,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/kankyou-seinouwari/",
+      "title": "環境性能割の廃止",
+      "desc": "2026年3月31日で廃止された取得時の税"
+    },
+    {
       "href": "/guide/denshi-shakensho/",
       "title": "電子車検証とは",
       "desc": "券面に載らない所有者・有効期間の確かめ方"

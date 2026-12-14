@@ -155,6 +155,7 @@ const data: GuideArticleProps = {
     { name: "軽自動車検査協会「自動車検査証返納届（一時使用中止）」", url: SRC.keiReturn },
   ],
   related: [
+    { href: "/guide/kankyou-seinouwari/", title: "環境性能割の廃止", desc: "2026年3月31日で廃止された取得時の税" },
     { href: "/guide/zeikin/", title: "車の税金の返金について", desc: "売却と廃車で異なる自動車税の還付" },
     { href: "/guide/nagare/", title: "車を売る流れ", desc: "査定の申込みから名義変更の完了確認まで" },
     { href: "/situation/shakenkire/", title: "車検切れの車を売る方法", desc: "車検を通すかどうかの判断材料" },
