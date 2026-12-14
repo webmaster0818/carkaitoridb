@@ -181,6 +181,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/touroku-jikou-shomeisho/",
+      "title": "登録事項等証明書とは",
+      "desc": "登録内容を証明書で確かめる取り方と手数料"
+    },
+    {
       "href": "/guide/shorui/",
       "title": "車売却の必要書類",
       "desc": "普通車・軽自動車の書類と再発行窓口"

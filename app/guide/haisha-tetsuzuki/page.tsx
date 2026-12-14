@@ -189,6 +189,9 @@ const data: GuideArticleProps = {
     { href: "/haisha/", title: "廃車・事故車・不動車の買取", desc: "廃車買取の掲載業者と判断ポイント" },
     { href: "/situation/fudousha/", title: "動かない車を売る方法", desc: "レッカー費用の目安と引取無料の業者" },
     { href: "/situation/shakenkire/", title: "車検切れの車を売る方法", desc: "公道を走れない車の売却手順" },
+    { href: "/guide/haisha-shomeisho/", title: "廃車証明書とは", desc: "登録識別情報等通知書と返納証明書" },
+    { href: "/guide/ichiji-massho-saitouroku/", title: "一時抹消した車の再登録", desc: "中古車新規登録の書類と手数料" },
+    { href: "/guide/tanin-meigi-haisha/", title: "他人名義の車を廃車にする", desc: "所有者の書類と相続の場合" },
   ],
 };
 

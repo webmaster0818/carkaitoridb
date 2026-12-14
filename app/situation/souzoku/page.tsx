@@ -231,6 +231,12 @@ export default function SouzokuPage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/tanin-meigi-haisha/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">他人名義の車を廃車にするには</span>
+                <span className="mt-1 block text-xs text-steel-500">亡くなった人の車は相続人1名で永久抹消できる扱い</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/haisha/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">廃車・事故車・不動車の買取</span>
                 <span className="mt-1 block text-xs text-steel-500">値がつかない車の売り方と手続きの一般知識</span>
