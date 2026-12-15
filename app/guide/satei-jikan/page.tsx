@@ -185,6 +185,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/satei-dake/", "title": "車の査定だけを頼む", "desc": "買取店5社の公式回答と断り方" },
     {
       "href": "/guide/nagare/",
       "title": "車を売る流れ",

@@ -185,6 +185,7 @@ const data: GuideArticleProps = {
     { name: "事故車買取のタウ 公式サイト", url: "https://www.tau-reuse.com/" },
   ],
   related: [
+    { href: "/guide/kaitai-todoke/", title: "解体届とは", desc: "一時抹消した車を解体したときの届出" },
     { href: "/guide/zeikin/", title: "車の税金の返金について", desc: "廃車で戻る自動車税・重量税・自賠責の計算例" },
     { href: "/haisha/", title: "廃車・事故車・不動車の買取", desc: "廃車買取の掲載業者と判断ポイント" },
     { href: "/situation/fudousha/", title: "動かない車を売る方法", desc: "レッカー費用の目安と引取無料の業者" },

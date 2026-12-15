@@ -134,6 +134,7 @@ const data: GuideArticleProps = {
     { name: "川崎市「軽自動車税」", url: SRC.kawasaki },
   ],
   related: [
+    { href: "/guide/shakenkire-meigi-henkou/", title: "車検切れの車の名義変更", desc: "普通車と軽自動車で違う扱い" },
     { href: "/guide/jouto-shomeisho/", title: "車の譲渡証明書の書き方", desc: "第21号様式の記入欄と記入例" },
     { href: "/guide/jibaiseki-meigi-henkou/", title: "自賠責保険の名義変更", desc: "必要書類とWeb・窓口の手続き" },
     { href: "/guide/shako-shoumei-haishi/", title: "車庫証明の廃止とは", desc: "廃止されたのはステッカーだけ・手数料の例" },

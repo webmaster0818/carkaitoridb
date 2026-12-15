@@ -153,6 +153,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/satei-dake/", "title": "車の査定だけを頼む", "desc": "買取店5社の公式回答と断り方" },
     {
       "href": "/guide/satei-jikan/",
       "title": "車査定にかかる時間",

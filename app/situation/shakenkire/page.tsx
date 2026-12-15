@@ -355,6 +355,10 @@ export default function ShakenkirePage() {
             <Link href="/guide/zeikin/" className="text-vermilion underline underline-offset-4">車売却と税金の基礎知識</Link>
             、納税通知書が届かない理由と課税の止め方は
             <Link href="/guide/shakenkire-jidoushazei/" className="text-vermilion underline underline-offset-4">車検切れの車の自動車税</Link>
+            、自走して運ぶ場合の許可は
+            <Link href="/guide/kari-number/" className="text-vermilion underline underline-offset-4">仮ナンバーの取り方</Link>
+            、個人へ譲る場合は
+            <Link href="/guide/shakenkire-meigi-henkou/" className="text-vermilion underline underline-offset-4">車検切れの車の名義変更</Link>
             にまとめています。
           </p>
         </section>

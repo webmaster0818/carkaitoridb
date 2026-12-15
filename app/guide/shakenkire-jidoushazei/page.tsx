@@ -187,6 +187,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/shakenkire-meigi-henkou/", "title": "車検切れの車の名義変更", "desc": "普通車と軽自動車で違う扱い" },
     {
       "href": "/situation/shakenkire/",
       "title": "車検切れの車を売る方法",

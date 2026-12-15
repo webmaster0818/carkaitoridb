@@ -123,6 +123,7 @@ const data: GuideArticleProps = {
     { name: "事故車買取のタウ 公式サイト", url: "https://www.tau-reuse.com/" },
   ],
   related: [
+    { href: "/guide/kari-number/", title: "仮ナンバーの取り方", desc: "必要書類・手数料750円・返却の期限" },
     { href: "/haisha/", title: "廃車・事故車・不動車の買取", desc: "掲載業者と処分前の判断ポイント" },
     { href: "/guide/haisha-tetsuzuki/", title: "廃車の手続きと費用", desc: "永久抹消・解体返納の手数料と期限" },
     { href: "/situation/shakenkire/", title: "車検切れの車を売る方法", desc: "公道を走れない車の運び方" },

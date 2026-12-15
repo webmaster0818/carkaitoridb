@@ -176,6 +176,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/meter-kaizan/", "title": "メーター改ざん車の売却", "desc": "査定の減点と売却後の対応" },
     {
       "href": "/guide/20nen-ochi/",
       "title": "20年落ちの車の買取",
