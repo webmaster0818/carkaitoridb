@@ -199,6 +199,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/jibaiseki-meigi-henkou/", "title": "自賠責保険の名義変更", "desc": "必要書類とWeb・窓口の手続き" },
     {
       "href": "/guide/kaigai-funin/",
       "title": "海外赴任で車はどうする？",

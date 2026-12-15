@@ -353,6 +353,8 @@ export default function ShakenkirePage() {
           <p className="mt-3 text-xs text-steel-500">
             ※ 税額・還付額などの金額は、自治体・年式・排気量・手続きの時期により異なります。最新の金額と取り扱いは各窓口の公式情報で確認してください。税金の全体像は
             <Link href="/guide/zeikin/" className="text-vermilion underline underline-offset-4">車売却と税金の基礎知識</Link>
+            、納税通知書が届かない理由と課税の止め方は
+            <Link href="/guide/shakenkire-jidoushazei/" className="text-vermilion underline underline-offset-4">車検切れの車の自動車税</Link>
             にまとめています。
           </p>
         </section>

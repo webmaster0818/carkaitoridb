@@ -185,6 +185,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/grade-shirabekata/",
+      "title": "車のグレードの調べ方",
+      "desc": "車台番号で検索できるメーカーの公式ページ"
+    },
+    {
       "href": "/compare/",
       "title": "車買取27社の比較表",
       "desc": "査定料・入金・キャンセル規定を同じ項目で比較"

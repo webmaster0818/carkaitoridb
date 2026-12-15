@@ -135,6 +135,8 @@ const data: GuideArticleProps = {
   ],
   related: [
     { href: "/guide/jouto-shomeisho/", title: "車の譲渡証明書の書き方", desc: "第21号様式の記入欄と記入例" },
+    { href: "/guide/jibaiseki-meigi-henkou/", title: "自賠責保険の名義変更", desc: "必要書類とWeb・窓口の手続き" },
+    { href: "/guide/shako-shoumei-haishi/", title: "車庫証明の廃止とは", desc: "廃止されたのはステッカーだけ・手数料の例" },
     { href: "/guide/auto-auction/", title: "オートオークションと個人", desc: "業者向けオークションの入会資格と個人の売り方" },
     { href: "/guide/nagare/", title: "車を売る流れ", desc: "業者に売る場合の6ステップ" },
     { href: "/guide/shorui/", title: "車売却の必要書類一覧", desc: "紛失時の再発行窓口" },

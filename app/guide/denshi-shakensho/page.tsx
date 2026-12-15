@@ -180,6 +180,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/grade-shirabekata/", "title": "車のグレードの調べ方", "desc": "車台番号で検索できるメーカーの公式ページ" },
     {
       "href": "/guide/touroku-jikou-shomeisho/",
       "title": "登録事項等証明書とは",

@@ -75,6 +75,7 @@ const data: GuideArticleProps = {
     { "name": "東京都主税局「自動車税種別割」", "url": "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu" }
   ],
   "related": [
+    { "href": "/guide/shako-shoumei-haishi/", "title": "車庫証明の廃止とは", "desc": "廃止されたのはステッカーだけ・手数料の例" },
     { "href": "/guide/kaigai-funin/", "title": "海外赴任で車はどうする？", "desc": "売却・一時抹消・家族に任せるの比較" },
     { "href": "/guide/juminhyo/", "title": "車の売却に住民票は必要？", "desc": "引っ越し後の住所のつながり" },
     { "href": "/guide/shorui/", "title": "車売却の必要書類一覧", "desc": "普通車・軽自動車の書類" },

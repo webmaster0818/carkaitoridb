@@ -110,6 +110,7 @@ const data: GuideArticleProps = {
     { "name": "日本自動車査定協会「変更箇所のお知らせ」2026年10月版", "url": "http://www.jaai.or.jp/images/jissiten/sateikijun261001/henkoukasho.pdf" }
   ],
   "related": [
+    { "href": "/guide/grade-shirabekata/", "title": "車のグレードの調べ方", "desc": "車検証で見る番号と公式の検索ページ" },
     {
       "href": "/guide/auto-auction/",
       "title": "オートオークションに個人は出品できる？",

@@ -50,7 +50,7 @@
   <url><loc>https://sell-car.net/guide/zeikin/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://sell-car.net/situation/souzoku/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://sell-car.net/situation/loan/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://sell-car.net/situation/shakenkire/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://sell-car.net/situation/shakenkire/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://sell-car.net/guide/shorui/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://sell-car.net/guide/keijidousha-shorui/</loc><lastmod>2026-11-16</lastmod></url>
   <url>
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/satei-simulation/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/satei-kijun/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -415,6 +415,36 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/tanin-meigi-haisha/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/number-plate-hazushikata/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/jibaiseki-meigi-henkou/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/grade-shirabekata/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/shakenkire-jidoushazei/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/shako-shoumei-haishi/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

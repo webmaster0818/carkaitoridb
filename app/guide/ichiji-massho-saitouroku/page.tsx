@@ -99,6 +99,7 @@ const data: GuideArticleProps = {
     { "name": "横浜市「自動車臨時運行許可（仮ナンバー）」", "url": "https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/todokede/rinziunkou/2019rinziunkou.html" }
   ],
   "related": [
+    { "href": "/guide/shako-shoumei-haishi/", "title": "車庫証明の廃止とは", "desc": "廃止されたのはステッカーだけ・手数料の例" },
     { "href": "/guide/haisha-shomeisho/", "title": "廃車証明書とは", "desc": "登録識別情報等通知書と返納証明書" },
     { "href": "/guide/haisha-tetsuzuki/", "title": "廃車の手続きと費用", "desc": "一時抹消・永久抹消の違い" },
     { "href": "/situation/shakenkire/", "title": "車検切れの車を売る方法", "desc": "一時抹消済みの車の売却も" },
