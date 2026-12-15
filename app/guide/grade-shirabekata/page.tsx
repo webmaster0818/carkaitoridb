@@ -162,6 +162,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/nenshiki-shirabekata/", "title": "車の年式の調べ方", "desc": "初度登録年月と製造年の違い" },
     {
       "href": "/guide/satei-simulation/",
       "title": "車査定シミュレーションの比較",

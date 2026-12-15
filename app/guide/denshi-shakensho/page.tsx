@@ -180,6 +180,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/nenshiki-shirabekata/", "title": "車の年式の調べ方", "desc": "初度登録年月と製造年の違い" },
     { "href": "/guide/grade-shirabekata/", "title": "車のグレードの調べ方", "desc": "車台番号で検索できるメーカーの公式ページ" },
     {
       "href": "/guide/touroku-jikou-shomeisho/",

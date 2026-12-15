@@ -173,6 +173,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/iten-masshou/", "title": "移転抹消とは", "desc": "名義変更と抹消登録の同時申請" },
     {
       "href": "/guide/kojin-baibai/",
       "title": "車の個人売買の名義変更",

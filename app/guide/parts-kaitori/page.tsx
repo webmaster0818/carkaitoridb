@@ -302,6 +302,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/buhin-tori/", "title": "廃車の部品取り", "desc": "外してよい部品と法律の決まり" },
     {
       "href": "/guide/genka-point/",
       "title": "査定で減額されやすい箇所",

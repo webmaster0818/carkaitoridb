@@ -187,6 +187,8 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/nouzei-shoumeisho/", "title": "自動車税の納税証明書の再発行", "desc": "窓口・必要なものと車検で不要になる条件" },
+    { "href": "/guide/jidoushazei-tainou-haisha/", "title": "自動車税を滞納している車の廃車", "desc": "未納分と還付金の扱い" },
     { "href": "/guide/shakenkire-meigi-henkou/", "title": "車検切れの車の名義変更", "desc": "普通車と軽自動車で違う扱い" },
     {
       "href": "/situation/shakenkire/",

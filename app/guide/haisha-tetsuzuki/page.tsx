@@ -185,6 +185,8 @@ const data: GuideArticleProps = {
     { name: "事故車買取のタウ 公式サイト", url: "https://www.tau-reuse.com/" },
   ],
   related: [
+    { href: "/guide/jidoushazei-tainou-haisha/", title: "自動車税を滞納している車の廃車", desc: "未納分と還付金の扱い" },
+    { href: "/guide/buhin-tori/", title: "廃車の部品取り", desc: "外してよい部品と法律の決まり" },
     { href: "/guide/kaitai-todoke/", title: "解体届とは", desc: "一時抹消した車を解体したときの届出" },
     { href: "/guide/zeikin/", title: "車の税金の返金について", desc: "廃車で戻る自動車税・重量税・自賠責の計算例" },
     { href: "/haisha/", title: "廃車・事故車・不動車の買取", desc: "廃車買取の掲載業者と判断ポイント" },

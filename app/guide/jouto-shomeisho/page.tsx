@@ -75,6 +75,7 @@ const data: GuideArticleProps = {
     { "name": "e-Gov法令検索「道路運送車両法」第13条（移転登録）", "url": "https://laws.e-gov.go.jp/law/326AC0000000185" }
   ],
   "related": [
+    { "href": "/guide/iten-masshou/", "title": "移転抹消とは", "desc": "名義変更と抹消登録の同時申請" },
     { "href": "/guide/jibaiseki-meigi-henkou/", "title": "自賠責保険の名義変更", "desc": "車を譲るときの保険の手続き" },
     { "href": "/guide/ininjo/", "title": "車買取の委任状", "desc": "委任状の記入欄と書き方" },
     { "href": "/guide/shorui/", "title": "車売却の必要書類一覧", "desc": "普通車・軽自動車の書類" },

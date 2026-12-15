@@ -235,6 +235,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/nenshiki-shirabekata/", "title": "車の年式の調べ方", "desc": "初度登録年月と製造年の違い" },
     {
       "href": "/guide/uru-timing/",
       "title": "車を売るタイミング",

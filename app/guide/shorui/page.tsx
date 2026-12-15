@@ -283,6 +283,12 @@ export default function ShoruiGuidePage() {
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             <li>
+              <Link href="/guide/nouzei-shoumeisho/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">自動車税の納税証明書の再発行</span>
+                <span className="mt-1 block text-xs text-steel-500">7都県の窓口・必要なものと手数料</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/keijidousha-shorui/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">軽自動車の売却に必要な書類</span>
                 <span className="mt-1 block text-xs text-steel-500">実印・印鑑証明書が要らない理由と普通車との違い</span>
