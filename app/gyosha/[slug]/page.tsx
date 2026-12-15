@@ -93,6 +93,58 @@ export default async function GyoshaPage({
             <p className="text-[15px] font-bold leading-loose text-steel-900">{c.lead_answer}</p>
           </div>
         )}
+        {c.reviews && (
+          <section className="mt-8 max-w-4xl">
+            <h2 className="section-title mb-4">{c.reviews.h2}</h2>
+            <p className="mb-4 max-w-3xl text-sm leading-loose text-steel-700">{c.reviews.intro}</p>
+            <div className="overflow-x-auto border border-chalk-line">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    {c.reviews.table.head.map((h) => (
+                      <th key={h} scope="col">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {c.reviews.table.rows.map((row) => (
+                    <tr key={row[0]}>
+                      {row.map((cell, j) =>
+                        j === 0 ? <th key={j} scope="row" className="w-32 md:w-44">{cell}</th> : <td key={j}>{cell}</td>,
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="mt-5 grid gap-4 md:grid-cols-2">
+              {[
+                { t: "良い評価の傾向", items: c.reviews.good },
+                { t: "気になる評価の傾向", items: c.reviews.concern },
+              ].map((g) => (
+                <div key={g.t} className="border border-chalk-line bg-chalk-card p-5">
+                  <h3 className="font-display text-base text-steel-900">{g.t}</h3>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-[13px] leading-loose text-steel-700">
+                    {g.items.map((t) => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <p className="mt-3 text-xs leading-relaxed text-steel-500">{c.reviews.note}</p>
+            <ul className="mt-2 space-y-1 text-xs text-steel-500">
+              {c.reviews.sources.map((s) => (
+                <li key={s.url}>
+                  出典:{" "}
+                  <a href={s.url} rel="nofollow noopener" target="_blank" className="text-vermilion underline underline-offset-4">
+                    {s.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         {c.fee_table && (
           <section className="mt-8 max-w-4xl">
             <h2 className="section-title mb-4">{c.name}の買取でかかる手数料・費用の一覧</h2>

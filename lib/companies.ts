@@ -53,6 +53,16 @@ export interface Company {
     checked: string;
     rows: { item: string; cost: string; detail: string; source: string }[];
   };
+  /** 口コミ・評判の確認結果（出典・掲載日・確認日つきの要約のみ。口コミの転載・創作はしない） */
+  reviews?: {
+    h2: string;
+    intro: string;
+    table: { head: string[]; rows: string[][] };
+    good: string[];
+    concern: string[];
+    note: string;
+    sources: { name: string; url: string }[];
+  };
   /** 関連ガイド（サイト内リンク・関連ページ欄の先頭に出す） */
   related_links?: { path: string; label: string; desc: string }[];
   /** 査定方法別の流れ（公式「査定の流れ」ページで確認できた社のみ） */
