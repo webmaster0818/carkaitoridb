@@ -185,6 +185,8 @@ const data: GuideArticleProps = {
     { name: "事故車買取のタウ 公式サイト", url: "https://www.tau-reuse.com/" },
   ],
   related: [
+    { "href": "/guide/idou-houkoku-bangou/", "title": "移動報告番号とは", "desc": "リサイクル券での探し方と申請書の記入" },
+    { "href": "/guide/keitora-haisha/", "title": "軽トラの廃車", "desc": "貨物用の税額と戻る重量税の計算例" },
     { "href": "/guide/truck-haisha/", "title": "トラックの廃車", "desc": "架装の扱いと減車の届出" },
     { href: "/guide/jidoushazei-tainou-haisha/", title: "自動車税を滞納している車の廃車", desc: "未納分と還付金の扱い" },
     { href: "/guide/buhin-tori/", title: "廃車の部品取り", desc: "外してよい部品と法律の決まり" },

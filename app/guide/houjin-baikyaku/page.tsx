@@ -67,6 +67,7 @@ const data: GuideArticleProps = {
     { "name": "軽自動車検査協会「名義変更（所有者・使用者の変更）」", "url": "https://www.keikenkyo.or.jp/procedures/change_name.html" }
   ],
   "related": [
+    { "href": "/guide/sharyou-baikyaku-shouhizei/", "title": "車両売却の消費税", "desc": "課税の対象額と申告方式別の計算例" },
     { "href": "/guide/eigyou-number/", "title": "営業ナンバーとは", "desc": "緑・黒ナンバーの車を売るときの手順" },
     { "href": "/guide/jigyouyou-renrakusho/", "title": "事業用自動車等連絡書とは", "desc": "緑・黒ナンバーの車を売るときの書類" },
     { "href": "/guide/shitadori-shiwake/", "title": "車の下取りの仕訳", "desc": "法人・個人事業主の記入例" },

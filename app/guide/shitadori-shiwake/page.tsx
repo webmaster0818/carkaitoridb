@@ -239,6 +239,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/sharyou-baikyaku-shouhizei/", "title": "車両売却の消費税", "desc": "課税の対象額と申告方式別の計算例" },
     { "href": "/guide/truck-taiyou-nensuu/", "title": "トラックの耐用年数", "desc": "帳簿価額の減り方と中古の年数" },
     {
       "href": "/guide/houjin-baikyaku/",

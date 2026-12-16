@@ -180,6 +180,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/jibaiseki-saihakkou/", "title": "自賠責保険の証明書の再発行", "desc": "申し込む人・窓口と契約先の調べ方" },
     {
       "href": "/guide/kojin-baibai/",
       "title": "車の個人売買の名義変更",

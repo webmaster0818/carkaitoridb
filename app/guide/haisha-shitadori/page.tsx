@@ -139,6 +139,7 @@ const data: GuideArticleProps = {
     { name: "東京都主税局「自動車税」", url: SRC.tokyo },
   ],
   related: [
+    { "href": "/guide/idou-houkoku-bangou/", "title": "移動報告番号とは", "desc": "リサイクル券での探し方と申請書の記入" },
     { href: "/guide/haisha-tetsuzuki/", title: "廃車の手続きと費用", desc: "永久抹消・解体返納の手数料と期限" },
     { href: "/guide/zeikin/", title: "車の税金の返金について", desc: "廃車で戻る自動車税・重量税・自賠責の計算例" },
     { href: "/haisha/", title: "廃車・事故車・不動車の買取", desc: "廃車買取の掲載業者と判断ポイント" },

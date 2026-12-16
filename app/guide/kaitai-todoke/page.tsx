@@ -188,6 +188,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/idou-houkoku-bangou/", "title": "移動報告番号とは", "desc": "リサイクル券での探し方と申請書の記入" },
     {
       "href": "/guide/haisha-tetsuzuki/",
       "title": "廃車の手続きと費用",

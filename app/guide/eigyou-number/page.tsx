@@ -218,6 +218,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/kuro-number-meigi-henkou/", "title": "黒ナンバーの名義変更", "desc": "譲る人・受け取る人の届出" },
     {
       "href": "/guide/jigyouyou-renrakusho/",
       "title": "事業用自動車等連絡書とは",

@@ -6,7 +6,7 @@
   <url><loc>https://sell-car.net/truck/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sell-car.net/haisha/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://sell-car.net/kyusha/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://sell-car.net/kei/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sell-car.net/kei/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sell-car.net/maker/suzuki/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://sell-car.net/maker/daihatsu/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://sell-car.net/maker/toyota/</loc><lastmod>2026-12-08</lastmod></url>
@@ -51,7 +51,7 @@
   <url><loc>https://sell-car.net/situation/souzoku/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://sell-car.net/situation/loan/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://sell-car.net/situation/shakenkire/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://sell-car.net/guide/shorui/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://sell-car.net/guide/shorui/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://sell-car.net/guide/keijidousha-shorui/</loc><lastmod>2026-11-16</lastmod></url>
   <url>
     <loc>https://sell-car.net/gyosha/gulliver/nagare/</loc>
@@ -139,7 +139,7 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/haisha-shitadori/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -427,7 +427,7 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/jibaiseki-meigi-henkou/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -469,7 +469,7 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/kaitai-todoke/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -565,6 +565,36 @@
   </url>
   <url>
     <loc>https://sell-car.net/guide/vin-code/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/idou-houkoku-bangou/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/jibaiseki-saihakkou/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/sharyou-baikyaku-shouhizei/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/keitora-haisha/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sell-car.net/guide/kuro-number-meigi-henkou/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

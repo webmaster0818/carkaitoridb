@@ -194,6 +194,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/keitora-haisha/", "title": "軽トラの廃車", "desc": "貨物用の税額と戻る重量税の計算例" },
     {
       "href": "/guide/jigyouyou-renrakusho/",
       "title": "事業用自動車等連絡書とは",

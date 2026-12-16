@@ -395,6 +395,12 @@ export default function KeiPage() {
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             <li>
+              <Link href="/guide/keitora-haisha/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">軽トラの廃車</span>
+                <span className="mt-1 block text-xs text-steel-500">貨物用の税額と戻る重量税の計算例</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/keijidousha-shorui/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">軽自動車の売却に必要な書類</span>
                 <span className="mt-1 block text-xs text-steel-500">実印・印鑑証明書が要らない理由・普通車との違い・再発行窓口</span>
