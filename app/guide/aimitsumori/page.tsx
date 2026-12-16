@@ -83,7 +83,8 @@ const data: GuideArticleProps = {
     { "href": "/guide/keiyakusho/", "title": "車買取の契約書", "desc": "モデル約款の条項と署名前の確認" },
     { "href": "/guide/satei-jikan/", "title": "車査定にかかる時間", "desc": "買取5社の公式の目安" },
     { "href": "/guide/campaign/", "title": "車買取のキャンペーン", "desc": "実施中の期間と特典の条件" },
-    { "href": "/compare/", "title": "掲載27社の比較表", "desc": "費用・入金・キャンセル条件" }
+    { "href": "/compare/", "title": "掲載27社の比較表", "desc": "費用・入金・キャンセル条件" },
+    { "href": "/gyosha/strema/", "title": "ストリマの口コミ・評判", "desc": "電話を使わず複数のオファーを比べる" }
   ]
 };
 

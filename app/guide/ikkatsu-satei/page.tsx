@@ -236,7 +236,8 @@ const data: GuideArticleProps = {
       "href": "/compare/",
       "title": "掲載27社の比較表",
       "desc": "査定料・入金・キャンセル規定"
-    }
+    },
+    { "href": "/gyosha/strema/", "title": "ストリマの口コミ・評判", "desc": "チャットで完結する一括査定の声と手数料" }
   ]
 };
 

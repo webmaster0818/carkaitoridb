@@ -197,7 +197,8 @@ const data: GuideArticleProps = {
       "href": "/situation/loan/",
       "title": "ローンが残っている車を売る",
       "desc": "所有権解除の手順"
-    }
+    },
+    { "href": "/gyosha/strema/", "title": "ストリマの口コミ・評判", "desc": "電話なしの一括査定とオークション代行の違い" }
   ],
   "datePublished": "2026-12-14",
   "dateModified": "2026-12-14",

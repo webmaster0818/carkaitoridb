@@ -92,7 +92,8 @@ const data: GuideArticleProps = {
     { "href": "/guide/satei-simulation/", "title": "車査定シミュレーション7つの比較", "desc": "個人情報なしで相場を調べる" },
     { "href": "/guide/shutchou-satei/", "title": "車の出張査定", "desc": "自宅で査定を受ける前の確認" },
     { "href": "/guide/satei-jikan/", "title": "車査定にかかる時間", "desc": "買取5社の公式記載" },
-    { "href": "/guide/ikkatsu-satei/", "title": "車の一括査定はやめたほうがいい？", "desc": "電話の社数の比較" }
+    { "href": "/guide/ikkatsu-satei/", "title": "車の一括査定はやめたほうがいい？", "desc": "電話の社数の比較" },
+    { "href": "/gyosha/strema/", "title": "ストリマの口コミ・評判", "desc": "チャットで進む一括査定の利用者の声" }
   ]
 };
 
