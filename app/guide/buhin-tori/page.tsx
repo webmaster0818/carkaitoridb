@@ -124,10 +124,9 @@ const data: GuideArticleProps = {
     {
       "h2": "外したETC車載器の扱い",
       "paragraphs": [
-        "ETC車載器には、氏名や住所などの個人情報は登録されていません。ETC総合情報ポータルサイトは、譲渡や廃棄のときに、個人情報やセットアップ情報を消す手続きは必要ないと説明しています。ETCマイレージサービスに登録している場合は、登録した情報の変更が必要です。",
-        "外した車載器を別の車に付けるときは、車両の情報が変わるため再セットアップが必要です。作業はセットアップ登録店に限られ、個人では行えません。人に譲る場合は、車載器管理番号もあわせて伝えます。"
+        "外した車載器を別の車に付けるときは、車両の情報が変わるため再セットアップが必要です。作業はセットアップ登録店に限られ、個人では行えません。"
       ],
-      "note": "出典：ETC総合情報ポータルサイト「車載器の譲渡・廃棄」「ETC車載器の再セットアップ」（いずれも2026年12月16日確認）。"
+      "note": "出典：阪神高速道路「ＥＴＣ車載器の再セットアップについて」「ＥＴＣ車載器（よくあるご質問）」（いずれも2026年12月16日確認）。"
     },
     {
       "h2": "「部品取り車」として売る場合",
@@ -182,12 +181,12 @@ const data: GuideArticleProps = {
       "url": "https://www.jarc.or.jp/automobile/glossary/"
     },
     {
-      "name": "ETC総合情報ポータルサイト「車載器の譲渡・廃棄」",
-      "url": "https://www.go-etc.jp/support/case"
+      "name": "阪神高速道路「ＥＴＣ車載器の再セットアップについて」",
+      "url": "https://www.hanshin-exp.co.jp/drivers/ryoukin/oshirase/etc_saisetup.html"
     },
     {
-      "name": "ETC総合情報ポータルサイト「ETC車載器の再セットアップ」",
-      "url": "https://www.go-etc.jp/support/re-setup"
+      "name": "阪神高速道路 よくあるご質問「ＥＴＣ車載器」",
+      "url": "https://www.hanshin-exp.co.jp/drivers/otoiawase/faq/faq_06.html"
     },
     {
       "name": "東京都主税局「自動車と税金」よくある質問",
