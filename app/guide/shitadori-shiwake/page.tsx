@@ -239,6 +239,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/truck-taiyou-nensuu/", "title": "トラックの耐用年数", "desc": "帳簿価額の減り方と中古の年数" },
     {
       "href": "/guide/houjin-baikyaku/",
       "title": "法人名義の車を売るときの必要書類",

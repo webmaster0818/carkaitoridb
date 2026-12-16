@@ -185,6 +185,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/vin-code/", "title": "VINコードとは", "desc": "10桁目の年式コードの一覧" },
     { "href": "/guide/katashiki-shitei-bangou/", "title": "型式指定番号とは", "desc": "車検証の場所と類別区分番号との違い" },
     {
       "href": "/guide/grade-shirabekata/",

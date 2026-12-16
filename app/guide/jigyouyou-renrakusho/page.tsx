@@ -177,6 +177,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/eigyou-number/", "title": "営業ナンバーとは", "desc": "見分け方と必要な許可・届出" },
     {
       "href": "/truck/",
       "title": "トラック・重機の買取",

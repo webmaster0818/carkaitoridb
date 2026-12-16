@@ -155,6 +155,7 @@ const data: GuideArticleProps = {
     { name: "軽自動車検査協会「自動車検査証返納届（一時使用中止）」", url: SRC.keiReturn },
   ],
   related: [
+    { "href": "/guide/truck-jidoushazei/", "title": "トラックの自動車税", "desc": "最大積載量別の税額と重課" },
     { "href": "/guide/shakenkire-jidoushazei/", "title": "車検切れの車の自動車税", "desc": "通知書が届かない理由と課税の止め方" },
     { href: "/guide/kankyou-seinouwari/", title: "環境性能割の廃止", desc: "2026年3月31日で廃止された取得時の税" },
     { href: "/guide/zeikin/", title: "車の税金の返金について", desc: "売却と廃車で異なる自動車税の還付" },

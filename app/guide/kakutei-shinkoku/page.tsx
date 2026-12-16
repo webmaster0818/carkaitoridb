@@ -222,6 +222,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/truck-taiyou-nensuu/", "title": "トラックの耐用年数", "desc": "自家用と運送事業用の違い" },
     {
       "href": "/guide/zeikin/",
       "title": "車の税金の返金",

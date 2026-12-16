@@ -167,6 +167,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/vin-code/", "title": "VINコードとは", "desc": "17桁の番号と車台番号の違い" },
     {
       "href": "/guide/grade-shirabekata/",
       "title": "車のグレードの調べ方",

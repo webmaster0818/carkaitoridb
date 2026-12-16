@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CategoryHub from "@/components/CategoryHub";
 import { getCategory } from "@/lib/companies";
 
@@ -9,6 +10,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/truck/" },
 };
 
+const truckGuides = [
+  { href: "/guide/truck-haisha/", title: "トラックの廃車", desc: "架装の処分、減車の届出、重量税の還付" },
+  { href: "/guide/truck-jidoushazei/", title: "トラックの自動車税", desc: "最大積載量別の自家用・営業用の年額" },
+  { href: "/guide/truck-taiyou-nensuu/", title: "トラックの耐用年数", desc: "車種別の年数と中古で買った場合の計算" },
+  { href: "/guide/eigyou-number/", title: "営業ナンバーとは", desc: "緑・黒ナンバーの車を売買するときの手順" },
+];
+
 export default function TruckPage() {
   const cat = getCategory("truck");
   return (
@@ -17,6 +25,21 @@ export default function TruckPage() {
       kicker="TRUCKS AND MACHINERY"
       h1="トラック・重機の買取｜商用車専門業者への相談前に確認したい判断ポイント"
       intro="トラック・ダンプ・クレーン付車両・建設機械は、乗用車とは買い手も評価の観点も大きく異なります。架装・上物・稼働時間まで評価の対象となるため、商用車を専門に扱う業者への相談が基本となります。本ページでは、一般的な判断ポイントと、専門2社の公式サイトで確認した条件をご説明します。"
+      leadSection={
+        <section className="mt-10">
+          <h2 className="section-title mb-5">トラックの税金・廃車・ナンバーの手続き</h2>
+          <ul className="grid gap-3 text-sm md:grid-cols-2">
+            {truckGuides.map((g) => (
+              <li key={g.href}>
+                <Link href={g.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                  <span className="font-display text-steel-900">{g.title}</span>
+                  <span className="mt-1 block text-xs text-steel-500">{g.desc}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      }
       points={[
         {
           t: "架装・上物を含めた商用車の評価",
