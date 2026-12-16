@@ -190,6 +190,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/isanbunkatsu-moushitate/", "title": "遺産分割協議成立申立書", "desc": "100万円以下の車の相続で使う書類" },
     {
       "href": "/situation/souzoku/",
       "title": "相続した車を売る",

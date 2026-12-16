@@ -223,6 +223,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/jigyouyou-renrakusho/", "title": "事業用自動車等連絡書とは", "desc": "緑・黒ナンバーの車を売るときの書類" },
     {
       "href": "/guide/shakenkire-meigi-henkou/",
       "title": "車検切れの車の名義変更",

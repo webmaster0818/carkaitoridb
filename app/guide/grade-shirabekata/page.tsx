@@ -162,6 +162,8 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/katashiki-shitei-bangou/", "title": "型式指定番号とは", "desc": "車検証の場所と類別区分番号との違い" },
+    { "href": "/guide/caution-plate/", "title": "コーションプレートとは", "desc": "貼付位置と車体の色番号" },
     { "href": "/guide/nenshiki-shirabekata/", "title": "車の年式の調べ方", "desc": "初度登録年月と製造年の違い" },
     {
       "href": "/guide/satei-simulation/",

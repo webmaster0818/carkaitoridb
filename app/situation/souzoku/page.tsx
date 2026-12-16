@@ -219,6 +219,12 @@ export default function SouzokuPage() {
           <h2 className="section-title mb-6">関連ページ</h2>
           <ul className="grid gap-3 text-sm md:grid-cols-2">
             <li>
+              <Link href="/guide/isanbunkatsu-moushitate/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">遺産分割協議成立申立書の書き方</span>
+                <span className="mt-1 block text-xs text-steel-500">100万円以下の車を相続するときの条件と記入欄</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/situation/loan/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">ローンが残っている車を売る方法</span>
                 <span className="mt-1 block text-xs text-steel-500">所有者欄がローン会社名義だった場合の手順</span>

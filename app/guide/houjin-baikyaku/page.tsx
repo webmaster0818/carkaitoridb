@@ -67,6 +67,7 @@ const data: GuideArticleProps = {
     { "name": "軽自動車検査協会「名義変更（所有者・使用者の変更）」", "url": "https://www.keikenkyo.or.jp/procedures/change_name.html" }
   ],
   "related": [
+    { "href": "/guide/jigyouyou-renrakusho/", "title": "事業用自動車等連絡書とは", "desc": "緑・黒ナンバーの車を売るときの書類" },
     { "href": "/guide/shitadori-shiwake/", "title": "車の下取りの仕訳", "desc": "法人・個人事業主の記入例" },
     { "href": "/guide/jouto-shomeisho/", "title": "車の譲渡証明書の書き方", "desc": "第21号様式の記入欄と記入例" },
     { "href": "/guide/ininjo/", "title": "車買取の委任状", "desc": "委任状の記入欄と書き方" },

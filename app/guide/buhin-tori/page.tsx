@@ -199,6 +199,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/etc-saisetup/", "title": "ETCの再セットアップ", "desc": "車の売買・ナンバー変更・付け替えのとき" },
     {
       "href": "/guide/parts-kaitori/",
       "title": "車のパーツ買取の条件比較",

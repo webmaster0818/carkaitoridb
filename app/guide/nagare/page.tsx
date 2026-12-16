@@ -135,6 +135,7 @@ const data: GuideArticleProps = {
     { name: "軽自動車検査協会「名義変更（売買・譲渡・その他）」", url: SRC.keiName },
   ],
   related: [
+    { href: "/guide/etc-saisetup/", title: "ETCの再セットアップ", desc: "車の売買・ナンバー変更・付け替えのとき" },
     { href: "/guide/shorui/", title: "車売却の必要書類一覧", desc: "普通車と軽自動車の違い・紛失時の再発行窓口" },
     { href: "/guide/trouble/", title: "車査定・車買取のキャンセルについて", desc: "契約後のキャンセル料と二重査定" },
     { href: "/guide/uru-timing/", title: "車を売るタイミング", desc: "4月1日の課税と年数の節目" },

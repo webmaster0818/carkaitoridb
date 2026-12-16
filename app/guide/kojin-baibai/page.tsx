@@ -134,6 +134,7 @@ const data: GuideArticleProps = {
     { name: "川崎市「軽自動車税」", url: SRC.kawasaki },
   ],
   related: [
+    { href: "/guide/etc-saisetup/", title: "ETCの再セットアップ", desc: "車の売買・ナンバー変更・付け替えのとき" },
     { href: "/guide/shakenkire-meigi-henkou/", title: "車検切れの車の名義変更", desc: "普通車と軽自動車で違う扱い" },
     { href: "/guide/jouto-shomeisho/", title: "車の譲渡証明書の書き方", desc: "第21号様式の記入欄と記入例" },
     { href: "/guide/jibaiseki-meigi-henkou/", title: "自賠責保険の名義変更", desc: "必要書類とWeb・窓口の手続き" },
