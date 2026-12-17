@@ -2,11 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
-import { SITE_NAME, SITE_URL, OPERATOR, SITUATION_CHECKED_LABEL } from "@/lib/site";
+import { getCompany } from "@/lib/companies";
+import { SITE_NAME, SITE_URL, OPERATOR, SITUATION_CHECKED_LABEL, jaDate } from "@/lib/site";
 
-const TITLE = "車検切れの車を売る方法｜公道を走行できない車の売却手順と注意点";
+/** 車検切れ・不動車の引き取り条件。確認日は data/companies.json から取る */
+const PICKUP: { slug: string; accept: string; cost: string }[] = [
+  { slug: "haishar", accept: "車検切れ・不動車・事故車も対象", cost: "無料（レッカー代も0円）" },
+  { slug: "haisyahonpo", accept: "不動車・長期放置車・エンジンがかからない車も対象", cost: "無料（レッカー代は廃車本舗が負担）" },
+  { slug: "carnext", accept: "動かない車・古い車も対象", cost: "無料（レッカー代も無料）" },
+  { slug: "tau", accept: "動かなくなった車・大破した車（事故車・損害車）", cost: "無料" },
+  { slug: "gulliver", accept: "車の状態によって異なる。金額がつかない場合もある", cost: "車検切れの車の出張買取は陸送費がかかり、買取金額から差し引かれる" },
+  { slug: "carseven", accept: "車検切れの車も買取可", cost: "確認できず" },
+  { slug: "nextage", accept: "車検切れの車も普通の車と同じように売れると記載", cost: "確認できず" },
+  { slug: "mota-car-kaitori", accept: "車検切れの車も申し込み・売却可", cost: "確認できず（買取店による）" },
+];
+
+const TITLE = "車検切れの車は売れる？引き取り無料の買取店と運び方3つを公式記載で比較【2026年12月】";
 const DESC =
-  "車検が切れた車も売却できます。ただし公道を自走できないため、レッカー車・積載車による引き取りが前提となります。仮ナンバー（市区町村で取得）に関する一般的な知識、車検を取り直してから売却するかの判断材料、引取無料の業者を選ぶ際の確認事項を、中立の立場で整理しています。";
+  "車検切れの車も、車検を取り直さずに売れます。公道は走れないため、買取店の引き取りが基本です。引き取り無料のハイシャル・廃車本舗・カーネクスト・タウと、陸送費がかかるガリバーなど8社の条件、仮ナンバーを含む運び方、必要書類と自動車税の扱いを整理しました。";
 const PATH = "/situation/shakenkire/";
 
 export const metadata: Metadata = {
@@ -21,7 +34,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: "2026-08-10",
-  dateModified: "2026-10-20",
+  dateModified: "2026-12-17",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -251,10 +264,10 @@ export default function ShakenkirePage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">EXPIRED INSPECTION</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          車検切れの車を売る方法｜公道を走行できない車の売却手順と注意点
+          車検切れの車は売れる？引き取り条件の比較と、運び方・必要書類
         </h1>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          車検が切れた車も売却は可能です。問題となるのは車の価値の有無ではなく、公道を走行できない車をどのように運ぶかという点です。本ページでは、車検切れの車を売却する一般的な手順、仮ナンバーの基礎知識、引き取り条件の確認事項を整理しています。
+          車検切れの車は、車検を取り直さずにそのまま売れます。公道は走れないため、運び方は「買取店の引き取り」「自分で手配するレッカー・積載車」「仮ナンバーでの自走」の3つで、手間と費用が最も少ないのは引き取り無料の買取店に頼む方法です。本ページでは、掲載社の引き取り条件、売却の手順、仮ナンバー、税と保険の扱いを整理しています。
         </p>
 
         {/* 結論先出し */}
@@ -268,6 +281,40 @@ export default function ShakenkirePage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* 引き取り条件の比較 */}
+        <section className="mt-14">
+          <h2 className="section-title mb-5">車検切れの車の引き取り条件（掲載社の公式記載）</h2>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  {["業者", "車検切れ・動かない車の扱い", "引き取り費用", "確認日"].map((h) => (
+                    <th key={h} scope="col">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {PICKUP.map((r) => {
+                  const c = getCompany(r.slug);
+                  return (
+                    <tr key={r.slug}>
+                      <th scope="row" className="w-28 md:w-36">
+                        <Link href={`/gyosha/${c.slug}/`} className="text-vermilion underline underline-offset-4">{c.name}</Link>
+                      </th>
+                      <td>{r.accept}</td>
+                      <td>{r.cost}</td>
+                      <td>{jaDate(c.confirmed_date)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 max-w-3xl text-xs leading-relaxed text-steel-500">
+            出典: 各社公式サイト。「確認できず」は公式サイトで金額・有無を確認できなかった項目で、無料という意味ではありません。年式が新しい車は、引き取り費用を差し引いた受取額で買取店と比べてください。
+          </p>
         </section>
 
         {/* 放置リスクの解説 */}

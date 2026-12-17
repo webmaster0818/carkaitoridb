@@ -90,7 +90,9 @@ export default async function GyoshaPage({
         )}
         {c.lead_answer && (
           <div className="mt-5 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4">
-            <p className="text-[15px] font-bold leading-loose text-steel-900">{c.lead_answer}</p>
+            {c.lead_answer.split("\n").map((t, i) => (
+              <p key={i} className={i === 0 ? "text-[15px] font-bold leading-loose text-steel-900" : "mt-3 text-sm leading-loose text-steel-800"}>{t}</p>
+            ))}
           </div>
         )}
         {c.reviews && (
@@ -132,6 +134,32 @@ export default async function GyoshaPage({
                 </div>
               ))}
             </div>
+            {c.reviews.check && (
+              <div className="mt-6">
+                <h3 className="mb-3 font-display text-base text-steel-900">{c.reviews.check.h3}</h3>
+                <div className="overflow-x-auto border border-chalk-line">
+                  <table className="spec-table">
+                    <thead>
+                      <tr>
+                        {c.reviews.check.head.map((h) => (
+                          <th key={h} scope="col">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {c.reviews.check.rows.map((row) => (
+                        <tr key={row[0]}>
+                          {row.map((cell, j) =>
+                            j === 0 ? <th key={j} scope="row" className="w-28 md:w-40">{cell}</th> : <td key={j}>{cell}</td>,
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-2 text-xs text-steel-500">{c.reviews.check.note}</p>
+              </div>
+            )}
             <p className="mt-3 text-xs leading-relaxed text-steel-500">{c.reviews.note}</p>
             <ul className="mt-2 space-y-1 text-xs text-steel-500">
               {c.reviews.sources.map((s) => (

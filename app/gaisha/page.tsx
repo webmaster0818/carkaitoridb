@@ -1,13 +1,67 @@
 import type { Metadata } from "next";
 import CategoryHub from "@/components/CategoryHub";
-import { getCategory } from "@/lib/companies";
+import Link from "next/link";
+import { getCategory, getCompany } from "@/lib/companies";
+import { jaDate } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "外車・輸入車の買取｜専門2社の条件比較と売却前の判断ポイント",
+  title: "外車買取はどこがいい？輸入車専門2社と対応7社の入金・キャンセル条件を比較【2026年12月】",
   description:
-    "外車・輸入車の売却前に確認したい判断ポイントと、輸入車専門の買取サービス2社（外車マスター・外車王）の査定料・入金・キャンセル規定を、公式サイトでの一次確認にもとづき比較しています。確認日（2026年10月18日）を明記しています。",
+    "外車・輸入車の買取に対応する9社を、専門店・買取店・オークション型に分けて比較しました。輸入車専門の外車マスターと外車王は査定無料で、入金は最短翌日・翌営業日です。キャンセルの条件と、専門店と総合店の使い分けも公式サイトの記載で整理しています。",
   alternates: { canonical: "/gaisha/" },
 };
+
+/** 輸入車に対応すると公式サイトに記載している掲載社。確認日は data/companies.json から取る */
+const ROWS: { slug: string; type: string; accept: string; pay: string; cancel: string }[] = [
+  { slug: "gaisha-master", type: "輸入車専門（自社で買取）", accept: "輸入車全般。不動車・事故車も可", pay: "最短翌日（ローンのない車）", cancel: "減額に応じない場合のキャンセル料はなし。ほかの規定は確認できず" },
+  { slug: "gaisha-oh", type: "輸入車専門（提携店の入札）", accept: "輸入車全般。事故車・不動車の案内あり", pay: "翌営業日。提携店の買取は3営業日以内", cancel: "引き渡し当日と翌日までは負担なし" },
+  { slug: "apple", type: "買取店", accept: "国産車・輸入車", pay: "おおよそ1週間以内", cancel: "店舗へ引き渡した翌日まで無料。翌々日以降は不可" },
+  { slug: "carseven", type: "買取店", accept: "国産車・輸入車。車検切れも可", pay: "契約金の50%（上限50万円）を当日中に前払い", cancel: "引き渡し日から7日以内は無料（契約内容により適用外あり）" },
+  { slug: "wecars", type: "買取店", accept: "国産車・輸入車", pay: "3営業日以内", cancel: "引き渡しの翌日まで無料（買取後の輸送費などの実費は請求の場合あり）" },
+  { slug: "ucarpac", type: "オークション型", accept: "国産車・輸入車。不動車は不可", pay: "3営業日以内、または3〜10営業日以内（公式FAQで表記が異なる）", cancel: "売却を承認するまでは断れる" },
+  { slug: "sellca", type: "オークション型", accept: "輸入車を含む。国内未登録車は不可", pay: "7日目〜14日目", cancel: "希望価格に届かなければ無料" },
+  { slug: "mota-car-kaitori", type: "一括査定（買取店へ取り次ぎ）", accept: "国産車・輸入車", pay: "原則1週間以内（買取店が支払う）", cancel: "引き渡しの翌日まで無料。以降は買取店の契約による" },
+  { slug: "carnext", type: "廃車・事故車も扱う買取店", accept: "国産車・輸入車。動かない車も可", pay: "原則1〜2週間程度", cancel: "成約後は手数料30,000円を請求される場合あり" },
+];
+
+function GaishaTable() {
+  return (
+    <section className="mt-8">
+      <h2 className="section-title mb-4">外車・輸入車に対応する9社の比較</h2>
+      <div className="overflow-x-auto border border-chalk-line">
+        <table className="spec-table">
+          <thead>
+            <tr>
+              {["業者", "種類", "対象（公式の記載）", "入金時期", "キャンセル", "確認日"].map((h) => (
+                <th key={h} scope="col">{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {ROWS.map((r) => {
+              const c = getCompany(r.slug);
+              return (
+                <tr key={r.slug}>
+                  <th scope="row" className="w-28 md:w-36">
+                    <Link href={`/gyosha/${c.slug}/`} className="text-vermilion underline underline-offset-4">{c.name}</Link>
+                  </th>
+                  <td>{r.type}</td>
+                  <td>{r.accept}</td>
+                  <td>{r.pay}</td>
+                  <td>{r.cancel}</td>
+                  <td>{jaDate(c.confirmed_date)}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-2 text-xs leading-relaxed text-steel-500">
+        出典: 各社公式サイト。入金時期は、車の引き渡しと必要書類がそろった後に数えます。並び順は種類ごとで、優劣を示すものではありません。
+      </p>
+    </section>
+  );
+}
 
 export default function GaishaPage() {
   const cat = getCategory("gaisha");
@@ -15,8 +69,8 @@ export default function GaishaPage() {
     <CategoryHub
       cat={cat}
       kicker="IMPORTED CARS"
-      h1="外車・輸入車の買取｜専門業者への相談前に確認したい判断ポイント"
-      intro="輸入車は流通量が国産車より少なく、車種・グレード・装備の評価には専門知識が求められます。総合買取店だけでなく、輸入車を専門に扱う業者への相談も選択肢のひとつです。本ページでは、売却前に確認したい一般的な判断ポイントと、輸入車専門2社の公式サイトで確認した条件をご説明します。"
+      h1="外車・輸入車の買取はどこがいい？専門2社と対応7社の条件を比較"
+      intro="外車の買取は、輸入車を専門に扱う外車マスター・外車王と、輸入車も扱う買取店やオークション型のサービスに頼めます。専門店1社と、仕組みの異なる店1社以上の査定額を比べると、金額の妥当性を判断しやすくなります。本ページでは、輸入車に対応すると公式サイトに記載している9社の条件を比較しました。"
       points={[
         {
           t: "輸入車専門業者という選択肢",
@@ -49,18 +103,23 @@ export default function GaishaPage() {
           d: "社外パーツの評価は業者によって考え方が分かれます。純正パーツを保管している場合は、その旨を査定時にお伝えいただくのが一般的です。",
         },
       ]}
+      leadSection={<GaishaTable />}
       faqs={[
+        {
+          q: "外車の買取はどこがいいですか？",
+          a: "車種や年式で合う店が変わります。新しい年式や限定車は、装備やグレードの差を査定に反映する輸入車専門店、電話のやり取りを減らしたい場合はオークション型、動かない車や古い車は廃車・事故車も扱う店が候補です。専門店を含む2社以上の査定額と、入金・キャンセルの条件を比べて決めてください。",
+        },
         {
           q: "輸入車専門の買取業者と総合買取店はどう違いますか？",
           a: "一般に、輸入車専門業者は輸入車の再販ルートや整備体制を持ち、車種・装備の評価に専門知識を使える点を特徴として掲げています。総合店とどちらが合うかは車種や状態によるため、両方に査定を依頼して条件を比較する方法もあります。",
         },
         {
           q: "動かない外車でも売れますか？",
-          a: "掲載2社（外車マスター・外車王）は、いずれも不動車・事故車への対応に関する記載が公式サイトにあります（2026年10月18日確認）。個別の可否は車両の状態によるため、各社への確認が必要です。",
+          a: "掲載2社（外車マスター・外車王）は、いずれも不動車・事故車への対応に関する記載が公式サイトにあります（2026年12月9日確認）。個別の可否は車両の状態によるため、各社への確認が必要です。",
         },
         {
           q: "査定に費用はかかりますか？",
-          a: "掲載2社とも、査定無料（出張査定含む）の記載を公式サイトで確認しています（2026年10月18日時点）。引取費用など査定以外の費用は公式で確認できなかった項目もあるため、各社詳細ページの表をご確認ください。",
+          a: "掲載2社とも、査定無料（出張査定含む）の記載を公式サイトで確認しています（2026年12月9日時点）。引取費用など査定以外の費用は公式で確認できなかった項目もあるため、各社詳細ページの表をご確認ください。",
         },
       ]}
     />

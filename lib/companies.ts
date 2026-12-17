@@ -60,6 +60,8 @@ export interface Company {
     table: { head: string[]; rows: string[][] };
     good: string[];
     concern: string[];
+    /** 気になる点と公式の条件の対応表（任意） */
+    check?: { h3: string; head: string[]; rows: string[][]; note: string };
     note: string;
     sources: { name: string; url: string }[];
   };
