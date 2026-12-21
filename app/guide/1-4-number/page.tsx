@@ -170,6 +170,11 @@ const data: GuideArticleProps = {
       "desc": "検査手数料と申請の書類"
     },
     {
+      "href": "/guide/sharyou-soujuuryou/",
+      "title": "車両総重量の計算方法",
+      "desc": "車検証の値から求める手順"
+    },
+    {
       "href": "/guide/zouton/",
       "title": "増トンとは",
       "desc": "最大積載量と免許の区分"

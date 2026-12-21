@@ -159,6 +159,11 @@ const data: GuideArticleProps = {
       "desc": "緑ナンバーの許可と届出"
     },
     {
+      "href": "/guide/sharyou-soujuuryou/",
+      "title": "車両総重量の計算方法",
+      "desc": "車検証の値から求める手順"
+    },
+    {
       "href": "/truck/",
       "title": "トラック・重機の買取",
       "desc": "商用車専門2社の条件の比較"
