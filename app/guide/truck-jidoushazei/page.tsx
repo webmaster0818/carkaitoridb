@@ -261,6 +261,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/zouton/",
+      "title": "増トンとは",
+      "desc": "最大積載量を変える検査と免許の区分"
+    },
+    {
       "href": "/guide/truck-haisha/",
       "title": "トラックの廃車",
       "desc": "架装の扱いと重量税の還付"

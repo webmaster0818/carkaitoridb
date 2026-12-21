@@ -218,6 +218,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/1-4-number/", "title": "1ナンバーと4ナンバーの違い", "desc": "普通貨物と小型貨物の大きさの基準" },
     { "href": "/guide/kuro-number-meigi-henkou/", "title": "黒ナンバーの名義変更", "desc": "譲る人・受け取る人の届出" },
     {
       "href": "/guide/jigyouyou-renrakusho/",

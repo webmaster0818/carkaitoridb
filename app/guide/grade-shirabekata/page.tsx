@@ -162,6 +162,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/3-5-number/", "title": "5ナンバーと3ナンバーの違い", "desc": "サイズと排気量の基準" },
     { "href": "/guide/vin-code/", "title": "VINコードとは", "desc": "輸入車の17桁の番号の見方" },
     { "href": "/guide/katashiki-shitei-bangou/", "title": "型式指定番号とは", "desc": "車検証の場所と類別区分番号との違い" },
     { "href": "/guide/caution-plate/", "title": "コーションプレートとは", "desc": "貼付位置と車体の色番号" },

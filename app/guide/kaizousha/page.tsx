@@ -219,6 +219,11 @@ const data: GuideArticleProps = {
   ],
   "related": [
     {
+      "href": "/guide/kouzou-henkou/",
+      "title": "構造変更の費用と必要書類",
+      "desc": "検査手数料と申請の書類"
+    },
+    {
       "href": "/guide/parts-kaitori/",
       "title": "車のパーツ買取",
       "desc": "純正部品の扱いと条件比較"
