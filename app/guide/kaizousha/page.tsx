@@ -218,6 +218,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/8-number/", "title": "8ナンバーの条件", "desc": "設備と面積の基準・車検の期間" },
     {
       "href": "/guide/kouzou-henkou/",
       "title": "構造変更の費用と必要書類",

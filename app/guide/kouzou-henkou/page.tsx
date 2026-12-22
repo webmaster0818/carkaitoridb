@@ -121,6 +121,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/8-number/", "title": "8ナンバーの条件", "desc": "設備と面積の基準・車検の期間" },
     {
       "href": "/guide/kaizousha/",
       "title": "改造車の買取",

@@ -71,6 +71,7 @@ const data: GuideArticleProps = {
     { "name": "軽自動車検査協会「解体返納」", "url": "https://www.keikenkyo.or.jp/procedures/scrapped/dismantling.html" }
   ],
   "related": [
+    { "href": "/guide/jidousha-teitouken/", "title": "自動車の抵当権とは", "desc": "売却・廃車への影響と抹消登録" },
     { "href": "/guide/haisha-tetsuzuki/", "title": "廃車の手続きと費用", "desc": "永久抹消・一時抹消の違いと手数料" },
     { "href": "/situation/souzoku/", "title": "相続した車を売る手続き", "desc": "移転登録から売却まで" },
     { "href": "/situation/loan/", "title": "ローンが残っている車を売る方法", "desc": "所有権留保と所有権解除" },

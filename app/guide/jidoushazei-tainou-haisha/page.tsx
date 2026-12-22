@@ -166,6 +166,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/kagonou-kanpu-tsuuchi/", "title": "過誤納金還付充当通知書とは", "desc": "廃車後に届く自動車税の通知の見方" },
     {
       "href": "/guide/zeikin/",
       "title": "車の税金の返金について",

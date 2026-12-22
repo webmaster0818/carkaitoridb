@@ -84,6 +84,7 @@ const data: GuideArticleProps = {
     { "name": "国民生活センター「増加する中古自動車の売却トラブル－強引な勧誘やキャンセル妨害も－」", "url": "https://www.kokusen.go.jp/news/data/n-20230322_1.html" }
   ],
   "related": [
+    { "href": "/guide/jidousha-teitouken/", "title": "自動車の抵当権とは", "desc": "売却・廃車への影響と抹消登録" },
     { "href": "/guide/trouble/", "title": "車査定・車買取のキャンセル", "desc": "契約前・後の違いと相談先" },
     { "href": "/guide/shorui/", "title": "車売却の必要書類", "desc": "普通車・軽自動車の書類一覧" },
     { "href": "/guide/nyukin/", "title": "車買取の入金時期", "desc": "買取店6社の公式記載" },

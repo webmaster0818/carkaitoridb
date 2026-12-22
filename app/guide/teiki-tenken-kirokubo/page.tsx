@@ -178,6 +178,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/gentei-shakenshou/", "title": "限定自動車検査証とは", "desc": "再検査の15日間と走れる期間" },
     {
       "href": "/guide/takaku-uru/",
       "title": "車を高く売る方法",

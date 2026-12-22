@@ -175,6 +175,8 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/gentei-shakenshou/", "title": "限定自動車検査証とは", "desc": "再検査の15日間と走れる期間" },
+    { "href": "/guide/yobi-kensa/", "title": "予備検査の有効期限", "desc": "3か月の数え方と検査手数料" },
     {
       "href": "/guide/ichiji-massho-saitouroku/",
       "title": "一時抹消した車の再登録",
