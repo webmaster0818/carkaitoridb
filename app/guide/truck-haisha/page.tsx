@@ -194,6 +194,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/trailer-meigi-henkou/", "title": "トレーラーの名義変更", "desc": "けん引する車の記録と必要書類" },
     { "href": "/guide/keitora-haisha/", "title": "軽トラの廃車", "desc": "貨物用の税額と戻る重量税の計算例" },
     {
       "href": "/guide/jigyouyou-renrakusho/",

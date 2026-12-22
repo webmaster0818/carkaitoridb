@@ -260,6 +260,8 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/trailer-meigi-henkou/", "title": "トレーラーの名義変更", "desc": "けん引する車の記録と必要書類" },
+    { "href": "/guide/truck-kojin-baibai/", "title": "トラックの個人売買", "desc": "対策地域で登録できない型式と契約の項目" },
     {
       "href": "/guide/zouton/",
       "title": "増トンとは",

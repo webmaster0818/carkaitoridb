@@ -14,6 +14,8 @@ const truckGuides = [
   { href: "/guide/truck-haisha/", title: "トラックの廃車", desc: "架装の処分、減車の届出、重量税の還付" },
   { href: "/guide/truck-jidoushazei/", title: "トラックの自動車税", desc: "最大積載量別の自家用・営業用の年額" },
   { href: "/guide/truck-taiyou-nensuu/", title: "トラックの耐用年数", desc: "車種別の年数と中古で買った場合の計算" },
+  { href: "/guide/truck-kojin-baibai/", title: "トラックの個人売買", desc: "対策地域で登録できない型式と契約の項目" },
+  { href: "/guide/trailer-meigi-henkou/", title: "トレーラーの名義変更", desc: "けん引する車の記録と必要書類" },
   { href: "/guide/eigyou-number/", title: "営業ナンバーとは", desc: "緑・黒ナンバーの車を売買するときの手順" },
 ];
 

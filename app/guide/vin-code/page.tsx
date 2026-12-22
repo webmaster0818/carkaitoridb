@@ -255,6 +255,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/tounansha-miwakekata/", "title": "盗難車の見分け方", "desc": "車台番号・車検証・売主の照合" },
     { "href": "/guide/shokken-dakoku/", "title": "職権打刻とは", "desc": "車台番号の打刻が読めないときの手続き" },
     {
       "href": "/guide/grade-shirabekata/",

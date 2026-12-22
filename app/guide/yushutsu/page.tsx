@@ -185,6 +185,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/yushutsu-shouhizei-kanpu/", "title": "中古車輸出の消費税還付", "desc": "対象の事業者・計算例・保存書類" },
     {
       "href": "/guide/haisha-tetsuzuki/",
       "title": "廃車の手続きと費用",

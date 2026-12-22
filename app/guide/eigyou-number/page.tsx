@@ -218,6 +218,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/truck-kojin-baibai/", "title": "トラックの個人売買", "desc": "対策地域で登録できない型式と契約の項目" },
     { "href": "/guide/1-4-number/", "title": "1ナンバーと4ナンバーの違い", "desc": "普通貨物と小型貨物の大きさの基準" },
     { "href": "/guide/kuro-number-meigi-henkou/", "title": "黒ナンバーの名義変更", "desc": "譲る人・受け取る人の届出" },
     {

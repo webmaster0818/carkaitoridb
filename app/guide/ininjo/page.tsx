@@ -91,6 +91,7 @@ const data: GuideArticleProps = {
     { "name": "日本自動車購入協会（JPUC）「モデル約款＜自動車買取契約書約款＞」", "url": "https://www.jpuc.or.jp/cockpit/storage/uploads/2023/03/20/2020.2.14.docx_uid_64180f6919351.pdf", "note": "令和2年2月14日改定" }
   ],
   "related": [
+    { "href": "/guide/jouto-shomeisho-funshitsu/", "title": "譲渡証明書を紛失したとき", "desc": "前の所有者に作り直しを頼む手順" },
     { "href": "/guide/jouto-shomeisho/", "title": "車の譲渡証明書の書き方", "desc": "第21号様式の記入欄と記入例" },
     { "href": "/guide/shorui/", "title": "車売却の必要書類", "desc": "普通車・軽自動車の書類一覧" },
     { "href": "/guide/keijidousha-shorui/", "title": "軽自動車を売るときの書類", "desc": "軽自動車検査協会の手続き" },
