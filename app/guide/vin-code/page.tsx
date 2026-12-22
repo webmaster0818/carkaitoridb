@@ -255,6 +255,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/shokken-dakoku/", "title": "職権打刻とは", "desc": "車台番号の打刻が読めないときの手続き" },
     {
       "href": "/guide/grade-shirabekata/",
       "title": "車のグレードの調べ方",

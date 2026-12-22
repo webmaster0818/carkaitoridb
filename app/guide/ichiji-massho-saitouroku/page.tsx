@@ -99,6 +99,7 @@ const data: GuideArticleProps = {
     { "name": "横浜市「自動車臨時運行許可（仮ナンバー）」", "url": "https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/todokede/rinziunkou/2019rinziunkou.html" }
   ],
   "related": [
+    { "href": "/guide/hoan-kijun-tekigoushou/", "title": "保安基準適合証とは", "desc": "有効期間15日間と検査手数料の違い" },
     { "href": "/guide/kari-number/", "title": "仮ナンバーの取り方", "desc": "必要書類・手数料750円・返却の期限" },
     { "href": "/guide/kaitai-todoke/", "title": "解体届とは", "desc": "一時抹消した車を解体したときの届出" },
     { "href": "/guide/shako-shoumei-haishi/", "title": "車庫証明の廃止とは", "desc": "廃止されたのはステッカーだけ・手数料の例" },

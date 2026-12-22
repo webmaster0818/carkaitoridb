@@ -167,6 +167,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/shokken-dakoku/", "title": "職権打刻とは", "desc": "車台番号が読めないときの手続き" },
     { "href": "/guide/vin-code/", "title": "VINコードとは", "desc": "17桁の番号と車台番号の違い" },
     {
       "href": "/guide/grade-shirabekata/",

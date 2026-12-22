@@ -134,6 +134,8 @@ const data: GuideArticleProps = {
     { name: "川崎市「軽自動車税」", url: SRC.kawasaki },
   ],
   related: [
+    { href: "/guide/shucchou-fuuin/", title: "出張封印とは", desc: "遠方の人に売ってナンバーが変わる場合" },
+    { href: "/guide/tesuryo-noufusho/", title: "手数料納付書の書き方", desc: "名義変更700円の印紙を貼る欄" },
     { href: "/guide/etc-saisetup/", title: "ETCの再セットアップ", desc: "車の売買・ナンバー変更・付け替えのとき" },
     { href: "/guide/shakenkire-meigi-henkou/", title: "車検切れの車の名義変更", desc: "普通車と軽自動車で違う扱い" },
     { href: "/guide/jouto-shomeisho/", title: "車の譲渡証明書の書き方", desc: "第21号様式の記入欄と記入例" },

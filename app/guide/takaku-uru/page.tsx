@@ -190,6 +190,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/teiki-tenken-kirokubo/", "title": "定期点検記録簿とは", "desc": "保存期間と書かれる内容" },
     {
       "href": "/guide/genka-point/",
       "title": "査定で減額されやすい箇所",

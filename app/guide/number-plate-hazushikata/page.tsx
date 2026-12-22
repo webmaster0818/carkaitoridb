@@ -188,6 +188,7 @@ const data: GuideArticleProps = {
     }
   ],
   "related": [
+    { "href": "/guide/shucchou-fuuin/", "title": "出張封印とは", "desc": "車を持ち込まずにナンバーを交換できる場合" },
     {
       "href": "/guide/haisha-tetsuzuki/",
       "title": "廃車の手続きと費用",
