@@ -68,10 +68,11 @@ export default function ComparePage() {
                       <a
                         href={cta.href}
                         rel={cta.rel}
+                        referrerPolicy={cta.referrerPolicy}
                         target="_blank"
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
-                        公式サイト ↗
+                        公式サイト{cta.sponsored && "（PR）"} ↗
                       </a><AffPixel src={cta.pixel} />
                       {c.status_notice && (
                         <p className="mt-2 text-[11px] font-bold leading-relaxed text-vermilion-dark">

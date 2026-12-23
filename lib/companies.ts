@@ -122,9 +122,9 @@ export function pickupSummary(c: Company): string {
 }
 
 /** CTAリンク: affiliateUrlがあれば優先(sponsored)・なければ公式(nofollow) */
-export function ctaFor(c: Company): { href: string; rel: string; pixel: string | null; sponsored: boolean } {
+export function ctaFor(c: Company): { href: string; rel: string; pixel: string | null; sponsored: boolean; referrerPolicy?: "no-referrer-when-downgrade" } {
   if (c.affiliateUrl) {
-    return { href: c.affiliateUrl, rel: "sponsored nofollow noopener", pixel: c.affiliateImpression ?? null, sponsored: true };
+    return { href: c.affiliateUrl, rel: "sponsored nofollow noopener", pixel: c.affiliateImpression ?? null, sponsored: true, referrerPolicy: c.affiliateUrl.includes("accesstrade.net") ? "no-referrer-when-downgrade" : undefined };
   }
   return { href: c.official_url, rel: "nofollow noopener", pixel: null, sponsored: false };
 }

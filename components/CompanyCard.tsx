@@ -55,10 +55,11 @@ export default function CompanyCard({ company }: { company: Company }) {
         <a
           href={cta.href}
           rel={cta.rel}
+          referrerPolicy={cta.referrerPolicy}
           target="_blank"
           className="btn-primary flex-1 text-sm"
         >
-          公式サイトへ
+          公式サイトへ{cta.sponsored && "（PR）"}
         </a><AffPixel src={cta.pixel} />
         <Link
           href={`/gyosha/${company.slug}/`}

@@ -301,7 +301,7 @@ export default async function ShoruiPage({
 
         <section className="mt-14">
           <div className="flex flex-col gap-3 sm:flex-row">
-            <a href={cta.href} rel={cta.rel} target="_blank" className="btn-primary">
+            <a href={cta.href} rel={cta.rel} referrerPolicy={cta.referrerPolicy} target="_blank" className="btn-primary">
               {c.name}の公式サイトを見る
             </a><AffPixel src={cta.pixel} />
             <Link href={`/gyosha/${c.slug}/`} className="btn-ghost">

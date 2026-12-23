@@ -110,6 +110,8 @@
     "slug": "haishar",
     "name": "ハイシャル",
     "official_url": "https://haishall.jp/",
+    "affiliateUrl": "https://t.felmat.net/fmcl?ak=N10076D.1.9144522R.A144050J",
+    "affiliateImpression": "https://t.felmat.net/fmimp/N10076D.9144522R.A144050J",
     "operator": {
       "name": "ユニオンエタニティ株式会社",
       "address": "大阪府大阪市西区南堀江1-1-14 四ツ橋中埜ビル4F",
@@ -682,6 +684,8 @@
     "slug": "carseven",
     "name": "カーセブン",
     "official_url": "https://www.carseven.co.jp/",
+    "affiliateUrl": "https://h.accesstrade.net/sp/cc?rk=0100oati00p4b6",
+    "affiliateImpression": "https://h.accesstrade.net/sp/rr?rk=0100oati00p4b6",
     "operator": {
       "name": "株式会社カーセブン デジフィールド",
       "address": "〒108-0073 東京都港区三田1丁目4番28号 三田国際ビル1階",
