@@ -19,7 +19,7 @@ const SRC = {
   niigata: "https://wwwtb.mlit.go.jp/hokushin/niigata/touroku/guidance/eikyuu.html",
   keiDismantle: "https://www.keikenkyo.or.jp/procedures/scrapped/dismantling.html",
   keiReturn: "https://www.keikenkyo.or.jp/procedures/scrapped/return.html",
-  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/car_shubetsu.html",
+  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
   kawasaki: "https://www.city.kawasaki.jp/kurashi/category/16-5-2-3-4-0-0-0-0-0.html",
   jars: "https://www.jars.gr.jp/",
 };

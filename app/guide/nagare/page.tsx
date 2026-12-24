@@ -17,7 +17,7 @@ const SRC = {
   transfer: "https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/transfer/index.html",
   doc: "https://www.jidoushatouroku-portal.mlit.go.jp/jidousha/kensatoroku/transfer/document/index.html",
   fee: "https://www.jidoushatouroku-portal.mlit.go.jp/assets/pdf/knstrk-tesuryo.pdf",
-  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/car_shubetsu.html",
+  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
   keiName: "https://www.keikenkyo.or.jp/procedures/change_name.html",
 };
 

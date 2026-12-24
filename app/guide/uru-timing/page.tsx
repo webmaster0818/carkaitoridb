@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const SRC = {
-  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/car_shubetsu.html",
+  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
   kawasaki: "https://www.city.kawasaki.jp/kurashi/category/16-5-2-3-4-0-0-0-0-0.html",
   hyogo: "https://web.pref.hyogo.lg.jp/kk22/2026jidousyazei.html",
   juryo: "https://www.mlit.go.jp/jidosha/content/001884517.pdf",

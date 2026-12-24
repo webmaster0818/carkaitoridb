@@ -18,7 +18,7 @@ const SRC = {
   jarsUser: "https://www.jars.gr.jp/gus/exju0010.html",
   jarsManual: "https://www.jars.gr.jp/apd/dmn/aaa_020_manual_ippanuser_siyouzumizidousyasyorizyoukyou.pdf",
   jarc: "https://www.jarc.or.jp/news/2519/",
-  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/car_shubetsu.html",
+  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
 };
 
 const data: GuideArticleProps = {

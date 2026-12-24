@@ -18,7 +18,7 @@ const SRC = {
   fee: "https://www.jidoushatouroku-portal.mlit.go.jp/assets/pdf/knstrk-tesuryo.pdf",
   keiName: "https://www.keikenkyo.or.jp/procedures/change_name.html",
   garage: "https://www.keishicho.metro.tokyo.lg.jp/tetsuzuki/kotsu/hokan/syako_tetsuzuki/jidousha_syomei.html",
-  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/car_shubetsu.html",
+  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
   kawasaki: "https://www.city.kawasaki.jp/kurashi/category/16-5-2-3-4-0-0-0-0-0.html",
 };
 

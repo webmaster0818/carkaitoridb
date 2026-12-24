@@ -16,7 +16,7 @@ const SRC = {
   denshi: "https://www.denshishakensho-portal.mlit.go.jp/user/about/",
   app: "https://www.denshishakensho-portal.mlit.go.jp/user/application/",
   aftc: "https://www.aftc.or.jp/content/files/pdf/aftc_info/aftcinfo_20241115.pdf",
-  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/car_shubetsu.html",
+  tokyo: "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/shubetsu",
   kyushu: "https://wwwtb.mlit.go.jp/kyushu/osirase/file001_020/file040.htm",
   kokusen: "https://www.kokusen.go.jp/news/data/n-20240618_1.html",
 };
