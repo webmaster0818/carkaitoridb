@@ -15,9 +15,9 @@
   <url><loc>https://sell-car.net/gyosha/gaisha-master/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/gulliver/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/apple/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://sell-car.net/gyosha/carseven/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://sell-car.net/gyosha/carseven/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/nextage/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://sell-car.net/gyosha/carsensor-kantan-net-satei/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sell-car.net/gyosha/carsensor-kantan-net-satei/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/zubat-car-kaitori/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/navikuru/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/mota-car-kaitori/</loc><lastmod>2026-12-08</lastmod></url>
@@ -31,7 +31,7 @@
   <url><loc>https://sell-car.net/gyosha/wecars/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/u-pohs/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/rabbit/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://sell-car.net/gyosha/carchs/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://sell-car.net/gyosha/carchs/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/carnext/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/haisyahonpo/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://sell-car.net/gyosha/tau/</loc><lastmod>2026-12-24</lastmod></url>
@@ -91,13 +91,13 @@
   </url>
   <url>
     <loc>https://sell-car.net/gyosha/carseven/nagare/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sell-car.net/gyosha/carseven/shorui/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
