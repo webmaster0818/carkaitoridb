@@ -207,7 +207,9 @@ export function companyFaq(c: Company): { q: string; a: string }[] {
       q: `${c.name}の入金はいつですか？`,
       a: isNA(c.nyukin)
         ? naAnswer("入金タイミング")
-        : `公式サイトの記載では「${c.nyukin}」とされています（${c.confirmed_date}確認）。`,
+        : c.nyukin!.includes("確認できず")
+          ? `${c.nyukin}（${c.confirmed_date}確認）。`
+          : `公式サイトの記載では「${c.nyukin}」とされています（${c.confirmed_date}確認）。`,
     },
     {
       q: c.cancel_q ?? `${c.name}は契約後にキャンセルできますか？`,
