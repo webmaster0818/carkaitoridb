@@ -70,6 +70,8 @@ export interface Company {
   /** 査定方法別の流れ（公式「査定の流れ」ページで確認できた社のみ） */
   flow_sections?: { title: string; source: string; steps: { step: string; body: string }[] }[];
   flow_checked?: string;
+  /** 業者別の追加の表（公式の記載にもとづき、出典と確認日を付ける） */
+  extra_sections?: { h2: string; intro: string; head: string[]; rows: string[][]; note?: string; sources: { name: string; url: string }[]; checked: string }[];
 }
 
 export const companies = raw as unknown as Company[];

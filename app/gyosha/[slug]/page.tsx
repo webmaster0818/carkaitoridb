@@ -255,6 +255,46 @@ export default async function GyoshaPage({
           )}
         </section>
 
+        {/* 業者別の追加の表 */}
+        {(c.extra_sections ?? []).map((sec) => (
+          <section key={sec.h2} className="mt-14 max-w-4xl">
+            <h2 className="section-title mb-4">{sec.h2}</h2>
+            <p className="mb-4 max-w-3xl text-sm leading-loose text-steel-700">{sec.intro}</p>
+            <div className="overflow-x-auto border border-chalk-line">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    {sec.head.map((h) => (
+                      <th key={h} scope="col">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {sec.rows.map((row) => (
+                    <tr key={row[0]}>
+                      {row.map((cell, j) =>
+                        j === 0 ? <th key={j} scope="row" className="w-28 md:w-40">{cell}</th> : <td key={j}>{cell}</td>,
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {sec.note && <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-700">{sec.note}</p>}
+            <ul className="mt-2 space-y-1 text-xs text-steel-500">
+              {sec.sources.map((s) => (
+                <li key={s.url}>
+                  出典:{" "}
+                  <a href={s.url} rel="nofollow noopener" target="_blank" className="text-vermilion underline underline-offset-4">
+                    {s.name}
+                  </a>
+                  （{jaDate(sec.checked)}確認）
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
         {/* 査定方法別の流れ */}
         {c.flow_sections && c.flow_sections.length > 0 && (
           <section className="mt-14">
