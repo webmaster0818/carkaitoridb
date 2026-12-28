@@ -4,7 +4,8 @@ import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
 /** 2026-12 追加のガイド記事（/guide/haisha-tetsuzuki/ 等）で共通に使う本文の型。見た目は /situation/shakenkire/ と同じクラス構成 */
-export type GuideItem = { t: string; d: string };
+export type GuideLink = { href: string; label: string };
+export type GuideItem = { t: string; d: string; link?: GuideLink };
 export type GuideTable = { caption?: string; head: string[]; rows: string[][]; note?: string };
 export type GuideSection = {
   h2: string;
@@ -15,6 +16,7 @@ export type GuideSection = {
   table?: GuideTable;
   paragraphs?: string[];
   note?: string;
+  link?: GuideLink;
 };
 export type GuideSource = { name: string; url: string; note?: string };
 export type GuideRelated = { href: string; title: string; desc: string };
@@ -38,6 +40,17 @@ export type GuideArticleProps = {
   checkedLabel: string;
   related: GuideRelated[];
 };
+
+function InlineLink({ link }: { link?: GuideLink }) {
+  if (!link) return null;
+  return (
+    <p className="mt-3 text-[13px] leading-loose">
+      <Link href={link.href} className="text-vermilion underline underline-offset-4">
+        {link.label}
+      </Link>
+    </p>
+  );
+}
 
 function Table({ table }: { table: GuideTable }) {
   return (
@@ -138,6 +151,7 @@ export default function GuideArticle(p: GuideArticleProps) {
                     <div key={it.t} className="border-l-2 border-vermilion bg-chalk-card p-5">
                       <h3 className="font-display text-base text-steel-900">{it.t}</h3>
                       <p className="mt-2 text-[13px] leading-loose text-steel-700">{it.d}</p>
+                      <InlineLink link={it.link} />
                     </div>
                   ) : (
                     <div key={it.t} className="border border-chalk-line bg-chalk-card p-5">
@@ -148,12 +162,14 @@ export default function GuideArticle(p: GuideArticleProps) {
                         {it.t}
                       </h3>
                       <p className="mt-3 text-[13px] leading-loose text-steel-700">{it.d}</p>
+                      <InlineLink link={it.link} />
                     </div>
                   ),
                 )}
               </div>
             ) : null}
             {s.note ? <p className="mt-3 text-xs leading-relaxed text-steel-500">{s.note}</p> : null}
+            <InlineLink link={s.link} />
           </section>
         ))}
 
