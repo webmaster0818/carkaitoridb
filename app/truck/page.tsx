@@ -19,6 +19,12 @@ const truckGuides = [
   { href: "/guide/eigyou-number/", title: "営業ナンバーとは", desc: "緑・黒ナンバーの車を売買するときの手順" },
 ];
 
+const craneRows = [
+  ["車の名義変更（移転登録）", "普通車・小型車の区分のトラック", "所有者が変わった日から15日以内", "運輸支局。新しい所有者が申請（手数料700円）"],
+  ["移動式クレーン検査証の書替え", "つり上げ荷重3トン以上", "設置している者が変わった後、10日以内", "所轄の労働基準監督署"],
+  ["移動式クレーン検査証の返還", "3トン以上のクレーンの使用を廃止したとき、または3トン未満に変更したとき", "遅滞なく", "所轄の労働基準監督署"],
+];
+
 export default function TruckPage() {
   const cat = getCategory("truck");
   return (
@@ -26,21 +32,61 @@ export default function TruckPage() {
       cat={cat}
       kicker="TRUCKS AND MACHINERY"
       h1="トラック・重機の買取｜商用車専門業者への相談前に確認したい判断ポイント"
-      intro="トラック・ダンプ・クレーン付車両・建設機械は、乗用車とは買い手も評価の観点も大きく異なります。架装・上物・稼働時間まで評価の対象となるため、商用車を専門に扱う業者への相談が基本となります。本ページでは、一般的な判断ポイントと、専門2社の公式サイトで確認した条件をご説明します。"
+      intro="トラック・ダンプ・ユニック車（クレーン付きトラック）・建設機械は、乗用車とは買い手も評価の観点も大きく異なります。架装・上物・稼働時間まで評価の対象となるため、商用車を専門に扱う業者への相談が基本となります。本ページでは、一般的な判断ポイントと、専門2社の公式サイトで確認した条件をご説明します。"
       leadSection={
-        <section className="mt-10">
-          <h2 className="section-title mb-5">トラックの税金・廃車・ナンバーの手続き</h2>
-          <ul className="grid gap-3 text-sm md:grid-cols-2">
-            {truckGuides.map((g) => (
-              <li key={g.href}>
-                <Link href={g.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
-                  <span className="font-display text-steel-900">{g.title}</span>
-                  <span className="mt-1 block text-xs text-steel-500">{g.desc}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
+        <>
+          <section className="mt-10">
+            <h2 className="section-title mb-5">ユニック車（クレーン付きトラック）を売るときの名義変更</h2>
+            <p className="max-w-3xl text-sm leading-loose text-steel-700">
+              つり上げ荷重が3トン以上のクレーンを備えたユニック車は、車の名義変更のほかに、移動式クレーン検査証の書替えが必要です。3トン未満のクレーンは検査証の対象外のため、車の名義変更だけを行います。
+            </p>
+            <div className="mt-5 overflow-x-auto">
+              <table className="w-full min-w-[560px] border-collapse text-left text-[13px] leading-relaxed">
+                <thead>
+                  <tr>
+                    {["手続き", "対象", "期限", "申請先"].map((h) => (
+                      <th key={h} scope="col" className="border border-chalk-line bg-chalk-card px-3 py-2 text-steel-900">{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {craneRows.map((r) => (
+                    <tr key={r[0]}>
+                      {r.map((c) => (
+                        <td key={c} className="border border-chalk-line px-3 py-2 align-top text-steel-700">{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 max-w-3xl text-sm leading-loose text-steel-700">
+              買い手の事業者は、クレーンの設置報告書に移動式クレーン明細書と検査証を添えます。売る前に、車検証とあわせてこの2点がそろっているかを確かめてください。買取店に売る場合は、検査証の書替えを誰が申請するかを契約の前に確認します。
+            </p>
+            <p className="mt-3 text-xs leading-loose text-steel-500">
+              出典：厚生労働省「
+              <a href="https://www.mhlw.go.jp/web/t_doc?dataId=74020000" target="_blank" rel="noopener noreferrer" className="text-vermilion underline underline-offset-4">クレーン等安全規則</a>
+              」第53条・第59条・第61条・第93条、「
+              <a href="https://www.mhlw.go.jp/web/t_doc?dataId=74002000&dataType=0&pageNo=1" target="_blank" rel="noopener noreferrer" className="text-vermilion underline underline-offset-4">労働安全衛生法施行令</a>
+              」第12条（いずれも2026年12月29日確認）をもとに当サイトが整理しました。車の名義変更の期限と手数料は、
+              <Link href="/guide/truck-kojin-baibai/" className="text-vermilion underline underline-offset-4">トラックの個人売買</Link>
+              のページに出典を掲載しています（2026年12月23日確認）。
+            </p>
+          </section>
+          <section className="mt-10">
+            <h2 className="section-title mb-5">トラックの税金・廃車・ナンバーの手続き</h2>
+            <ul className="grid gap-3 text-sm md:grid-cols-2">
+              {truckGuides.map((g) => (
+                <li key={g.href}>
+                  <Link href={g.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                    <span className="font-display text-steel-900">{g.title}</span>
+                    <span className="mt-1 block text-xs text-steel-500">{g.desc}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </>
       }
       points={[
         {
@@ -49,7 +95,7 @@ export default function TruckPage() {
         },
         {
           t: "車検証の用途・形状区分の確認",
-          d: "商用車は車検証に記載された用途（貨物など）・形状（ダンプ、キャブオーバなど）によって扱いが異なります。お問い合わせの際は、車検証をお手元に用意し、記載どおりにお伝えいただくと正確です。",
+          d: "商用車は車検証に記載された用途（貨物など）・形状（ダンプ、キャブオーバなど）によって扱いが異なります。クレーン車や高所作業車には、特種用途自動車（8ナンバー）の区分があります（国土交通省の通達・2026年12月23日確認）。お問い合わせの際は、車検証をお手元に用意し、記載どおりにお伝えいただくと正確です。",
         },
         {
           t: "事業で使用を続ける場合のリースバック",
@@ -75,6 +121,10 @@ export default function TruckPage() {
         },
       ]}
       faqs={[
+        {
+          q: "ユニック車を売るとき、車の名義変更のほかに必要な手続きはありますか？",
+          a: "つり上げ荷重が3トン以上の場合は、移動式クレーン検査証の書替えが必要です。設置している者が変わった後、10日以内に所轄の労働基準監督署へ申請します（クレーン等安全規則 第59条・2026年12月29日確認）。3トン未満のクレーンは、この検査証の対象外です。",
+        },
         {
           q: "トラックと一緒に重機（建設機械）も売れますか？",
           a: "掲載2社（トラック王国・Bee Truck）は、いずれも公式サイトで建設機械・重機を取扱対象として記載しています（2026年11月3日確認）。機種ごとの可否は各社への確認が必要です。",
