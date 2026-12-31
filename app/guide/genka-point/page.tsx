@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "事故歴や故障箇所を黙っていたらどうなりますか？",
-    a: "契約後に減額や契約解除の話になるおそれがあります。日本自動車購入協会（JPUC）のモデル約款では、売る側に、修復歴の有無などを「知りうる限りの範囲」で申告する義務があります。国民生活センターは、修復歴などを適切に告げていれば、それを理由とした契約後の減額に応じる必要はないとしています（2026年12月13日確認）。",
+    a: "契約後に減額や契約解除の話になるおそれがあります。日本自動車購入協会（JPUC）のモデル約款では、売る側に、修復歴の有無などを「知りうる限りの範囲」で申告する義務があります。",
   },
   {
     q: "整備記録簿が見つからない場合、売れなくなりますか？",
@@ -119,7 +119,7 @@ export default function GuideGenkaPointPage() {
             事故歴・修復歴・故障箇所・冠水歴など、知っている事項は査定の時に伝えます。日本自動車購入協会（JPUC）の自動車買取モデル約款では、修復歴の有無、走行メーター交換の有無、走行上の不具合などについて、「知りうる限りの範囲」での申告義務が定められています。契約時の申告と実際の状態が食い違うと、引き渡し後に減額を求められる、いわゆる二重査定のトラブルにつながるおそれがあります。
           </p>
           <p className="mt-4 text-sm leading-loose text-steel-700">
-            国民生活センターは、修復歴などを適切に告げていれば、それを理由とした契約後の減額に応じる必要はないとしています（2026年12月13日確認）。伝えた内容は、契約書の記載とあわせて控えておきます。契約後の減額をしない方針を掲げる業者もあり、掲載社では旧車王が「二重査定いたしません」「契約後の減額は一切ありません」（JPUC適正買取店）と、ハイシャルが「契約完了後や実車確認後の減額は一切ございません」と公式サイトに記載しています（{SITUATION_CHECKED_LABEL}確認）。こうした規定の有無は業者選びの比較材料になります。
+            伝えた内容は、契約書の記載とあわせて控えておきます。契約後の減額をしない方針を掲げる業者もあり、掲載社では旧車王が「二重査定いたしません」「契約後の減額は一切ありません」（JPUC適正買取店）と、ハイシャルが「契約完了後や実車確認後の減額は一切ございません」と公式サイトに記載しています（{SITUATION_CHECKED_LABEL}確認）。こうした規定の有無は業者選びの比較材料になります。
           </p>
         </section>
 
@@ -160,7 +160,7 @@ export default function GuideGenkaPointPage() {
         <section className="mt-14">
           <h2 className="section-title mb-5">出典と確認日</h2>
           <p className="text-sm leading-loose text-steel-700">
-            日本自動車査定協会の査定基準の資料名と確認日は<Link href="/guide/satei-kijun/" className="text-vermilion underline underline-offset-4">車の査定基準</Link>、買取6社の助言と国民生活センターの公表資料は<Link href="/guide/takaku-uru/" className="text-vermilion underline underline-offset-4">車を高く売る方法</Link>、改造車に関する各社の説明は<Link href="/guide/kaizousha/" className="text-vermilion underline underline-offset-4">改造車の買取</Link>、JPUCのモデル約款は<Link href="/guide/jikosha-shitadori/" className="text-vermilion underline underline-offset-4">事故車の下取り</Link>のページに、出典のURLとあわせて掲載しています。
+            日本自動車査定協会の査定基準の資料名と確認日は<Link href="/guide/satei-kijun/" className="text-vermilion underline underline-offset-4">車の査定基準</Link>、買取6社の助言は<Link href="/guide/takaku-uru/" className="text-vermilion underline underline-offset-4">車を高く売る方法</Link>、改造車に関する各社の説明は<Link href="/guide/kaizousha/" className="text-vermilion underline underline-offset-4">改造車の買取</Link>、JPUCのモデル約款は<Link href="/guide/jikosha-shitadori/" className="text-vermilion underline underline-offset-4">事故車の下取り</Link>のページに、出典のURLとあわせて掲載しています。
           </p>
         </section>
 
